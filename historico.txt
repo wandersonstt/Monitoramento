@@ -2167,3 +2167,13 @@ error|18:34:28|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
 success|18:34:31|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
 error|08:21:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
 success|08:21:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:33:55|❌ <strong>PEPMV</strong> CAIU!
+success|11:33:57|✅ <strong>PEPMV</strong> VOLTOU.
+error|11:54:09|❌ <strong>SOULMV</strong> CAIU!
+success|11:54:12|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:54:17|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:54:21|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:54:25|❌ <strong>SOULMV</strong> CAIU!
+error|11:54:29|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:54:33|✅ <strong>SOULMV</strong> VOLTOU.
+success|11:54:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.

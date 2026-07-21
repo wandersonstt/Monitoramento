@@ -7,3 +7,6 @@ obj/
 .vscode/
 *.user
 *.suo
+
+dados_graficos.json
+uptime.json
