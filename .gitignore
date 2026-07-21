@@ -1,0 +1,9 @@
+# Pastas de compilação do .NET
+bin/
+obj/
+
+# Configurações locais do Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
