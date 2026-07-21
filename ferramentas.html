@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOC Tools </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ferramentas.css?v=19">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-sha1/0.6.0/sha1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="header-brand">
+            <a href="index.html" class="btn-back"><i class="fas fa-arrow-left"></i></a>
+            <div>
+                <h1>NOC Tools</h1>
+                <span class="subtitle">Sistema de Operações </span>
+            </div>
+        </div>
+        </header>
+
+    <div class="main-container">
+        
+        <h2 class="group-title">Rede & Infra</h2>
+        <div class="grid-apps">
+            <div class="app-card" onclick="openModal('modal-ping')">
+                <div class="icon-box orange"><i class="fas fa-exchange-alt"></i></div><span>Ping</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-trace')">
+                <div class="icon-box purple"><i class="fas fa-route"></i></div><span>Traceroute</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-port')">
+                <div class="icon-box green"><i class="fas fa-door-open"></i></div><span>Porta TCP</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-calc')">
+                <div class="icon-box gray"><i class="fas fa-calculator"></i></div><span>Calc IP</span>
+            </div>
+        </div>
+
+        <h2 class="group-title">Web & Domínio</h2>
+        <div class="grid-apps">
+            <div class="app-card" onclick="openModal('modal-dns')">
+                <div class="icon-box blue"><i class="fas fa-sitemap"></i></div><span>DNS</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-whois')">
+                <div class="icon-box blue"><i class="fas fa-id-card"></i></div><span>Whois</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-http')">
+                <div class="icon-box blue"><i class="fas fa-globe"></i></div><span>Headers</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-reverse')">
+                <div class="icon-box blue"><i class="fas fa-history"></i></div><span>Reverso</span>
+            </div>
+        </div>
+
+        <h2 class="group-title error-text">Security & Red Team</h2>
+        <div class="grid-apps">
+            <div class="app-card" onclick="openModal('modal-scan')">
+                <div class="icon-box red"><i class="fas fa-radar"></i></div><span>Admin Scan</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-sqli')">
+                <div class="icon-box red"><i class="fas fa-bug"></i></div><span>SQLi Dorks</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-hashid')">
+                <div class="icon-box red"><i class="fas fa-search"></i></div><span>Hash ID</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-jwt')">
+                <div class="icon-box red"><i class="fas fa-shield-alt"></i></div><span>JWT Decode</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-hash')">
+                <div class="icon-box yellow"><i class="fas fa-fingerprint"></i></div><span>Hash Gen</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-aes')">
+                <div class="icon-box green"><i class="fas fa-key"></i></div><span>AES-256</span>
+            </div>
+        </div>
+
+        <h2 class="group-title">Dev & Análise</h2>
+        <div class="grid-apps">
+            <div class="app-card" onclick="openModal('modal-json')">
+                <div class="icon-box white"><i class="fas fa-brackets-curly"></i></div><span>JSON</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-regex')">
+                <div class="icon-box white"><i class="fas fa-asterisk"></i></div><span>Regex</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-url')">
+                <div class="icon-box white"><i class="fas fa-link"></i></div><span>URL Parser</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-encoder')">
+                <div class="icon-box yellow"><i class="fas fa-code"></i></div><span>Encoder</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-time')">
+                <div class="icon-box white"><i class="fas fa-clock"></i></div><span>Timestamp</span>
+            </div>
+        </div>
+
+        <h2 class="group-title">Geral</h2>
+        <div class="grid-apps">
+            <div class="app-card" onclick="openModal('modal-stego')">
+                <div class="icon-box purple"><i class="fas fa-image"></i></div><span>Esteganografia</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-qr')">
+                <div class="icon-box white"><i class="fas fa-qrcode"></i></div><span>QR Code +</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-pass')">
+                <div class="icon-box white"><i class="fas fa-lock"></i></div><span>Senhas</span>
+            </div>
+            <div class="app-card" onclick="openModal('modal-info')">
+                <div class="icon-box white"><i class="fas fa-laptop-code"></i></div><span>Device Info</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay" onclick="closeAllModals()"></div>
+
+    <div id="modal-ping" class="modal-window"><div class="modal-header"><h3>Ping</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="ping-host" placeholder="IP/Domínio"><button onclick="runPing()" class="btn-action">Pingar</button><div id="res-ping" class="console-output small"></div></div></div>
+    <div id="modal-trace" class="modal-window"><div class="modal-header"><h3>Traceroute</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="trace-host" placeholder="Destino"><button onclick="runTraceroute()" class="btn-action">Rastrear</button><textarea id="res-trace" class="console-output small"></textarea></div></div>
+    <div id="modal-port" class="modal-window"><div class="modal-header"><h3>Porta TCP</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><div class="row-inputs"><input type="text" id="port-host" placeholder="Host" style="flex:2"><input type="number" id="port-num" placeholder="Porta" style="flex:1"></div><button onclick="runPortTest()" class="btn-action">Testar</button><div id="res-port" class="console-output small"></div></div></div>
+    <div id="modal-calc" class="modal-window"><div class="modal-header"><h3>Calc IP</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><div class="row-inputs"><input type="text" id="calc-ip" placeholder="IP"><input type="number" id="calc-mask" placeholder="CIDR"></div><button onclick="runIPCalc()" class="btn-action">Calcular</button><div id="res-calc" class="console-output small"></div></div></div>
+    <div id="modal-dns" class="modal-window"><div class="modal-header"><h3>DNS</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="dns-host" placeholder="Domínio"><button onclick="runDNS()" class="btn-action">Consultar</button><div id="res-dns" class="console-output small"></div></div></div>
+    <div id="modal-whois" class="modal-window"><div class="modal-header"><h3>Whois</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="whois-host" placeholder="Domínio"><button onclick="runWhois()" class="btn-action">Consultar</button><textarea id="res-whois" class="console-output small"></textarea></div></div>
+    <div id="modal-http" class="modal-window"><div class="modal-header"><h3>Headers</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="header-url" placeholder="URL"><button onclick="runHttpHeader()" class="btn-action">Ver</button><textarea id="res-header" class="console-output small"></textarea></div></div>
+    <div id="modal-reverse" class="modal-window"><div class="modal-header"><h3>Reverso</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="reverse-ip" placeholder="IP"><button onclick="runReverseDNS()" class="btn-action">Buscar</button><div id="res-reverse" class="console-output small"></div></div></div>
+    
+    <div id="modal-scan" class="modal-window"><div class="modal-header"><h3>Admin Scan</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="scan-host" placeholder="alvo.com"><button onclick="runAdminScan()" class="btn-action red">Scan</button><div id="res-scan" class="console-output small"></div></div></div>
+    <div id="modal-sqli" class="modal-window"><div class="modal-header"><h3>SQLi Dorks</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><select id="dork-type"><option value="1">Parâmetros PHP</option><option value="2">Erros SQL</option><option value="3">Admin</option></select><input type="text" id="dork-keyword" placeholder="Palavra-chave"><button onclick="runDorkSearch()" class="btn-action red">Buscar</button></div></div>
+    <div id="modal-hash" class="modal-window"><div class="modal-header"><h3>Hash Gen</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="text" id="hash-input" placeholder="Texto..." oninput="runHashGen()"><div class="console-output small" style="font-size:0.75rem;"><div style="color:#aaa;">MD5: <span id="res-md5" class="click-copy" style="color:var(--primary)"></span></div><div style="color:#aaa;">SHA1: <span id="res-sha1" class="click-copy" style="color:var(--primary)"></span></div><div style="color:#aaa;">SHA256: <span id="res-sha256" class="click-copy" style="color:var(--primary)"></span></div></div></div></div>
+    <div id="modal-aes" class="modal-window"><div class="modal-header"><h3>AES-256</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="password" id="aes-key" placeholder="Chave"><textarea id="aes-in" class="small-area" placeholder="Msg"></textarea><div class="btn-group"><button onclick="runAES('enc')" class="btn-mini">Cifrar</button><button onclick="runAES('dec')" class="btn-mini">Decifrar</button></div><div id="aes-out" class="console-output small click-copy"></div></div></div>
+    <div id="modal-jwt" class="modal-window large"><div class="modal-header"><h3>JWT Decoder</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><p class="tool-desc">Decodifica tokens JWT.</p><textarea id="jwt-in" class="small-area" placeholder="Token JWT..."></textarea><button onclick="runJWT()" class="btn-action red">Decodificar</button><div id="jwt-out" class="console-output" style="white-space:pre;"></div></div></div>
+    <div id="modal-hashid" class="modal-window"><div class="modal-header"><h3>Hash Identifier</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><p class="tool-desc">Identifica tipo de hash.</p><input type="text" id="hashid-in" placeholder="Hash..."><button onclick="runHashID()" class="btn-action red">Identificar</button><div id="hashid-out" class="console-output small"></div></div></div>
+    <div id="modal-regex" class="modal-window"><div class="modal-header"><h3>Regex Tester</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><p class="tool-desc">Testar Regex.</p><input type="text" id="regex-pattern" placeholder="Padrão"><textarea id="regex-text" class="small-area" placeholder="Texto..."></textarea><button onclick="runRegex()" class="btn-action">Testar</button><div id="regex-out" class="console-output small"></div></div></div>
+    <div id="modal-url" class="modal-window"><div class="modal-header"><h3>URL Parser</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><p class="tool-desc">Analisar URL.</p><input type="text" id="url-in" placeholder="URL..."><button onclick="runURLParser()" class="btn-action">Analisar</button><div id="url-out" class="console-output small" style="white-space:pre;"></div></div></div>
+    <div id="modal-encoder" class="modal-window"><div class="modal-header"><h3>Encoder</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><textarea id="encode-in" class="small-area" placeholder="Texto"></textarea><div class="btn-group"><button onclick="doBase64('enc')" class="btn-mini">B64 Enc</button><button onclick="doBase64('dec')" class="btn-mini">B64 Dec</button><button onclick="doHex()" class="btn-mini">Hex</button></div><textarea id="encode-out" class="console-output small" readonly></textarea></div></div>
+    <div id="modal-json" class="modal-window large"><div class="modal-header"><h3>JSON</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><textarea id="json-in" class="small-area" style="height:150px;" placeholder='JSON...'></textarea><div class="btn-group"><button onclick="formatJSON()" class="btn-mini">Formatar</button><button onclick="minifyJSON()" class="btn-mini">Minificar</button></div><textarea id="json-out" class="console-output" style="height:150px;" readonly></textarea></div></div>
+    <div id="modal-time" class="modal-window"><div class="modal-header"><h3>Timestamp</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><div class="row-inputs"><input type="text" id="ts-in" placeholder="Timestamp"><button onclick="convertTimestamp()" class="btn-mini" style="flex:0 0 50px;"><i class="fas fa-arrow-right"></i></button><input type="text" id="ts-out" readonly placeholder="Data"></div><button onclick="setCurrentTimestamp()" class="btn-action mt-10">Agora</button></div></div>
+    <div id="modal-info" class="modal-window"><div class="modal-header"><h3>Info</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><div id="device-info-res" class="console-output">...</div><button onclick="getDeviceInfo()" class="btn-action">Atualizar</button></div></div>
+    <div id="modal-stego" class="modal-window large"><div class="modal-header"><h3>Stego</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><div class="tabs"><button class="tab-btn active" onclick="tabStego('hide')">Esconder</button><button class="tab-btn" onclick="tabStego('read')">Ler</button></div><div id="stego-hide-panel"><div class="row-inputs"><input type="file" id="stego-upload-enc" class="file-input"><input type="password" id="stego-pass" placeholder="Senha"></div><button onclick="stegoWrite()" class="btn-action primary mt-10">Gerar</button><div id="stego-preview" style="display:none;margin-top:15px;text-align:center;"><img id="stego-img-out" style="max-width:100%;"></div></div><div id="stego-read-panel" style="display:none;"><div class="row-inputs"><input type="file" id="stego-upload-dec" class="file-input"><input type="password" id="stego-pass-dec" placeholder="Senha"></div><button onclick="stegoRead()" class="btn-action mt-10">Ler</button><div id="stego-res" class="console-output mt-10"></div></div></div></div>
+    
+    <div id="modal-qr" class="modal-window large">
+        <div class="modal-header"><h3>QR Code Universal</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div>
+        <div class="modal-body">
+            <div class="row-inputs">
+                <select id="qr-type" onchange="toggleQrInputs()" style="flex:2">
+                    <option value="url">Link / Site</option>
+                    <option value="wifi">Wi-Fi</option>
+                    <option value="pix">PIX (Copia e Cola)</option>
+                    <option value="whatsapp">WhatsApp</option>
+                    <option value="vcard">Cartão Visita (VCard)</option>
+                    <option value="email">E-mail</option>
+                    <option value="sms">SMS</option>
+                    <option value="text">Texto Simples</option>
+                    <option value="login">Login & Senha (Custom)</option>
+                </select>
+                <select id="qr-res" style="flex:1"><option value="200">Médio</option><option value="300" selected>Grande</option></select>
+            </div>
+
+            <div id="qr-inputs-area" class="mt-10">
+                
+                <div class="qr-group" id="group-url">
+                    <input type="text" id="qr-urlval" placeholder="https://seu-site.com">
+                </div>
+
+                <div class="qr-group" id="group-pix" style="display:none;">
+                    <textarea id="qr-pix-code" placeholder="Cole aqui o código 'Copia e Cola' do seu banco..." style="height:80px;"></textarea>
+                    <p style="font-size:0.75rem; color:#aaa; margin-top:5px;">Gere o código no app do seu banco e cole aqui.</p>
+                </div>
+
+                <div class="qr-group" id="group-wifi" style="display:none;">
+                    <input type="text" id="qr-ssid" placeholder="Nome da Rede (SSID)" class="mb-10">
+                    <select id="qr-wifi-type" class="mb-10">
+                        <option value="WPA">WPA/WPA2 (Padrão)</option>
+                        <option value="WEP">WEP</option>
+                        <option value="nopass">Aberta (Sem senha)</option>
+                    </select>
+                    <input type="text" id="qr-wifipass" placeholder="Senha da Rede">
+                </div>
+
+                <div class="qr-group" id="group-whatsapp" style="display:none;">
+                    <input type="text" id="qr-wanum" placeholder="Número (ex: 5511999999999)" class="mb-10">
+                    <input type="text" id="qr-wamsg" placeholder="Mensagem Opcional">
+                </div>
+
+                <div class="qr-group" id="group-vcard" style="display:none;">
+                    <input type="text" id="qr-v-name" placeholder="Nome Completo" class="mb-10">
+                    <input type="text" id="qr-v-tel" placeholder="Telefone" class="mb-10">
+                    <input type="text" id="qr-v-email" placeholder="E-mail" class="mb-10">
+                    <input type="text" id="qr-v-org" placeholder="Empresa / Cargo">
+                </div>
+
+                <div class="qr-group" id="group-email" style="display:none;">
+                    <input type="text" id="qr-mail-to" placeholder="Para (email)" class="mb-10">
+                    <input type="text" id="qr-mail-sub" placeholder="Assunto" class="mb-10">
+                    <textarea id="qr-mail-body" placeholder="Mensagem..." style="height:60px;"></textarea>
+                </div>
+
+                <div class="qr-group" id="group-sms" style="display:none;">
+                    <input type="text" id="qr-sms-tel" placeholder="Número" class="mb-10">
+                    <textarea id="qr-sms-body" placeholder="Mensagem..." style="height:60px;"></textarea>
+                </div>
+
+                <div class="qr-group" id="group-text" style="display:none;">
+                    <textarea id="qr-txt-val" placeholder="Digite seu texto..." style="height:80px;"></textarea>
+                </div>
+
+                <div class="qr-group" id="group-login" style="display:none;">
+                    <input type="text" id="qr-user" placeholder="Usuário" class="mb-10">
+                    <input type="password" id="qr-pass" placeholder="Senha">
+                </div>
+
+            </div>
+            <button onclick="genQR()" class="btn-action primary mt-10">Gerar QR Code</button>
+            <div id="qr-result" class="qr-result-area"></div>
+        </div>
+    </div>
+
+    <div id="modal-pass" class="modal-window"><div class="modal-header"><h3>Senha</h3><span class="close-btn" onclick="closeAllModals()">&times;</span></div><div class="modal-body"><input type="range" id="pass-len" min="8" max="64" value="16"><button onclick="genPass()" class="btn-action">Gerar (<span id="pass-val">16</span>)</button><div id="res-pass" class="console-output small click-copy"></div></div></div>
+
+    <script src="ferramentas.js?v=19"></script>
+</body>
+</html>

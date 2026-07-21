@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>NOC Monitor </title>
+    <link id="favicon" rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+    
+
+    
+    
+    <header>
+        <div class="logo"><img src="plano_de_fundo/logo.png" alt="NOC"></div>
+        <div class="status-summary">
+            <div class="summary-item total" title="Total"><i class="fas fa-server"></i> <span id="count-total">0</span></div>
+            <div class="summary-item online" title="Online"><i class="fas fa-check-circle"></i> <span id="count-online">0</span></div>
+            <div class="summary-item offline" title="Offline"><i class="fas fa-times-circle"></i> <span id="count-offline">0</span></div>
+            <div class="summary-item maint" style="display:none;" title="Em Manutenção"><i class="fas fa-tools"></i> <span id="count-maint">0</span></div>
+        </div>
+        <div class="controls">
+            <div class="search-box"><input type="text" id="search-input" placeholder="Buscar servidor..."></div>
+            
+            <button id="btn-map" class="btn-ctrl" title="Mapa de Topologia"><i class="fas fa-project-diagram"></i></button>
+            <button id="btn-bi" class="btn-ctrl" title="Relatório Gerencial (BI)"><i class="fas fa-chart-pie"></i></button>
+            <button id="btn-fullscreen" class="btn-ctrl" title="Modo TV"><i class="fas fa-expand"></i></button>
+            <button id="btn-sound" class="btn-ctrl on" title="Som Geral"><i class="fas fa-volume-up"></i></button>
+            <button id="btn-logs" class="btn-ctrl" title="Logs e Notas"><i class="fas fa-clipboard-list"></i><span id="log-badge" class="badge">0</span></button>
+            
+            <button id="btn-tools" class="btn-ctrl" title="Ferramentas TI" onclick="window.open('ferramentas.html', '_blank')">
+                <i class="fas fa-toolbox"></i>
+            </button>
+            <button id="btn-manage" class="btn-ctrl" title="Adicionar/Remover"><i class="fas fa-plus-circle"></i></button>
+            <button id="btn-settings" class="btn-ctrl" title="Configurações"><i class="fas fa-cog"></i></button>
+        </div>
+        <div class="header-info"><p id="current-date"></p><div id="clock" class="clock"></div></div>
+    </header>
+    <main>
+        <div id="cards-container" class="cards-wrapper">
+            <div class="loading-msg"><i class="fas fa-circle-notch fa-spin"></i> Iniciando Monitoramento...</div>
+        </div>
+    </main>
+    <div id="log-sidebar" class="sidebar">
+        <div class="sidebar-header"><h3>CENTRAL DE OPERAÇÕES</h3><button id="close-logs" class="close-btn">&times;</button></div>
+        <div class="sidebar-section"><div class="section-title"><h4>📝 Bloco de Notas</h4><button id="clear-notes" class="btn-mini"><i class="fas fa-trash"></i></button></div><textarea id="notepad" class="notepad-area" placeholder="Digite avisos ou observações importantes aqui..."></textarea></div>
+        <hr class="sidebar-divider">
+        <div class="sidebar-section flex-grow"><div class="section-title"><h4>📜 Histórico de Eventos</h4><div><button id="btn-export" class="btn-mini" title="Baixar CSV"><i class="fas fa-download"></i></button><button id="clear-logs" class="btn-mini" title="Limpar"><i class="fas fa-trash"></i></button></div></div><div id="log-list" class="log-list"><div class="empty-log">Nenhum evento registrado.</div></div></div>
+    </div>
+    <div id="chart-modal" class="modal"><div class="modal-content large-modal"><span class="close-modal close-chart">&times;</span><h2 id="chart-title">📊 Análise de Desempenho</h2><div class="chart-container"><canvas id="pingChart"></canvas></div></div></div>
+    
+    <div id="map-modal" class="modal">
+        <div class="modal-content large-modal" style="width: 95%; height: 95%; max-width: 1600px; display:flex; flex-direction:column;">
+            <span class="close-modal close-map">&times;</span><h2><i class="fas fa-project-diagram"></i> Topologia de Rede</h2>
+            <div class="map-container-wrapper">
+                <div id="network-map"></div>
+                <div class="map-overlay-info"><i class="fas fa-info-circle"></i> <b>Dica:</b> Use o scroll para zoom e arraste para mover.</div>
+                <div class="map-controls"><button class="btn-map-ctrl" id="map-fit" title="Ajustar à Tela"><i class="fas fa-compress-arrows-alt"></i></button><button class="btn-map-ctrl" id="map-stab" title="Estabilizar"><i class="fas fa-anchor"></i></button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="bi-modal" class="modal"><div class="modal-content large-modal" style="width: 95%; max-width: 1200px;"><span class="close-modal close-bi">&times;</span><h2>📈 Dashboard Gerencial (BI)</h2><div class="bi-grid"><div class="bi-card"><h4>Disponibilidade (7d)</h4><div id="bi-uptime-total" class="bi-value good">--%</div></div><div class="bi-card"><h4>Alertas (Hoje)</h4><div id="bi-alerts-count" class="bi-value">0</div></div><div class="bi-card"><h4>Latência Média</h4><div id="bi-avg-latency" class="bi-value info">-- ms</div></div><div class="bi-chart-box full-width"><h4>🏆 Top 5 - Maior Latência Média</h4><div style="height: 200px;"><canvas id="chart-top-latency"></canvas></div></div><div class="bi-chart-box"><h4>⚠️ Estabilidade (Sucesso x Falha)</h4><div style="height: 200px;"><canvas id="chart-stability"></canvas></div></div><div class="bi-chart-box"><h4>🕒 Latência por Horário</h4><div style="height: 200px;"><canvas id="chart-peak-hours"></canvas></div></div></div></div></div>
+    
+    <div id="settings-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span><h2>⚙️ Configurações</h2>
+            <div class="config-tabs"><button class="tab-btn active" data-tab="tab-geral">Geral</button><button class="tab-btn" data-tab="tab-telegram">Telegram</button></div>
+            <div id="tab-geral" class="tab-content active">
+                <div class="config-section"><h3><i class="fas fa-volume-up"></i> Áudio & Alertas</h3><div class="switch-wrapper"><label>🗣️ Narração de Voz (TTS)</label><label class="switch"><input type="checkbox" id="cfg-voice"><span class="slider"></span></label></div><div style="margin-top: 15px;"><div class="config-row"><div class="config-group half"><label>🔔 Som:</label><select id="cfg-sound-type"><option value="beep">Bip Clássico</option><option value="siren">🚨 Sirene</option><option value="scifi">👽 Futurista</option><option value="low">🔉 Grave</option></select></div><div class="config-group half"><label>📢 Volume (<span id="vol-display">100%</span>):</label><input type="range" id="cfg-volume" min="0" max="100" value="100"></div></div><button id="btn-test-sound" class="btn-action secondary"><i class="fas fa-play"></i> Testar Som</button></div></div>
+                <div class="config-section"><h3><i class="fas fa-stopwatch"></i> Monitoramento</h3><div class="config-group"><label>Intervalo (segundos):</label> <input type="number" id="cfg-interval" value="2" min="1"></div><div class="config-group"><label>Considerar Offline após (seg):</label> <input type="number" id="cfg-time-offline" value="6"></div></div>
+                <div class="config-section"><h3><i class="fas fa-tachometer-alt"></i> Limites de Latência</h3><div class="config-row"><div class="config-group half"><label><i class="fas fa-circle" style="color:#2ecc71"></i> Verde até:</label> <input type="number" id="cfg-limit-green" value="40"></div><div class="config-group half"><label><i class="fas fa-circle" style="color:#f39c12"></i> Laranja até:</label> <input type="number" id="cfg-limit-orange" value="70"></div></div></div>
+            </div>
+            <div id="tab-telegram" class="tab-content">
+                <div class="config-section"><h3><i class="fab fa-telegram-plane"></i> Integração Telegram</h3><div class="switch-wrapper"><label>Ativar Notificações</label><label class="switch"><input type="checkbox" id="tel-active"><span class="slider"></span></label></div><div class="config-group" style="margin-top: 15px;"><label>Bot Token:</label> <input type="text" id="tel-token" placeholder="Cole seu Token aqui"></div><div class="config-group"><label>Chat ID:</label> <div class="input-group"><input type="text" id="tel-chatid" placeholder="Ex: -100123456..."><button id="btn-get-id" class="btn-inline" title="Preencher Automaticamente"><i class="fas fa-magic"></i> Obter ID</button></div><small style="color: #aaa; font-size: 0.85em; margin-top: 8px; display:block; line-height: 1.4;"><i class="fas fa-info-circle"></i> Envie um "Oi" para seu bot e clique no botão azul para preencher automático.</small></div><button id="btn-test-telegram" class="btn-action secondary"><i class="fas fa-paper-plane"></i> Testar Envio</button></div>
+            </div>
+            <button id="btn-save-config" class="btn-action primary"><i class="fas fa-save"></i> Salvar Alterações</button>
+        </div>
+    </div>
+
+    <div id="manage-modal" class="modal">
+        <div class="modal-content large-modal" style="max-width: 900px;">
+            <span class="close-modal close-manage">&times;</span><h2><i class="fas fa-server"></i> Central de Dispositivos</h2>
+            <div class="manage-container">
+                <div class="manage-card"><h3><i class="fas fa-plus-circle"></i> Novo Cadastro</h3><div class="form-grid-row"><div class="input-box"><label>Nome do Dispositivo</label><input type="text" id="new-name" placeholder="Ex: Servidor Principal"></div><div class="input-box"><label>Endereço IP / Host</label><input type="text" id="new-ip" placeholder="Ex: 192.168.1.100"></div></div><div class="form-grid-row"><div class="input-box"><label>Categoria</label><select id="new-cat"><option value="Geral">📂 Geral</option><option value="Servidores">🖥️ Servidores</option><option value="Rede">📡 Rede / Link</option><option value="Câmeras">📷 Câmeras</option><option value="Impressoras">🖨️ Impressoras</option><option value="Banco de Dados">🗄️ Banco de Dados</option></select></div><div class="input-box"><label>URL do Agente (Opcional)</label><input type="text" id="new-agent" placeholder="http://ip/agente.php"></div></div><div class="input-box"><label>Ícone de Exibição</label><div class="icon-selection-grid"><label class="icon-option"><input type="radio" name="new-icon" value="server" checked><div class="icon-box" title="Servidor"><i class="fas fa-server"></i></div></label><label class="icon-option"><input type="radio" name="new-icon" value="network-wired"><div class="icon-box" title="Switch/Rede"><i class="fas fa-network-wired"></i></div></label><label class="icon-option"><input type="radio" name="new-icon" value="wifi"><div class="icon-box" title="Wifi"><i class="fas fa-wifi"></i></div></label><label class="icon-option"><input type="radio" name="new-icon" value="video"><div class="icon-box" title="Câmera"><i class="fas fa-video"></i></div></label><label class="icon-option"><input type="radio" name="new-icon" value="desktop"><div class="icon-box" title="Computador"><i class="fas fa-desktop"></i></div></label><label class="icon-option"><input type="radio" name="new-icon" value="print"><div class="icon-box" title="Impressora"><i class="fas fa-print"></i></div></label><label class="icon-option"><input type="radio" name="new-icon" value="database"><div class="icon-box" title="Banco"><i class="fas fa-database"></i></div></label><label class="icon-option"><input type="radio" name="new-icon" value="globe"><div class="icon-box" title="Internet"><i class="fas fa-globe"></i></div></label></div></div><button id="btn-add-server" class="btn-action primary" style="margin-top: 20px;"><i class="fas fa-save"></i> Salvar Dispositivo</button></div>
+                <div class="manage-card"><h3><i class="fas fa-list-ul"></i> Dispositivos Cadastrados</h3><div class="table-responsive"><table class="modern-table"><thead><tr><th>Dispositivo</th><th>Endereço IP</th><th>Categoria</th><th style="text-align:center;">Agente</th><th style="text-align:center;">Ação</th></tr></thead><tbody id="manage-list-body"></tbody></table></div></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script><script>if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').catch(err=>console.error('Erro PWA',err));}</script>
+<script>
+// 1. Configurações de Áudio
+// Certifique-se que o arquivo alerta.mp3 está na mesma pasta do seu index.html
+const somAlerta = new Audio('alerta.mp3'); 
+somAlerta.loop = true; 
+
+// 2. Criar o CSS do Alerta dinamicamente (MELHORADO)
+const style = document.createElement('style');
+style.innerHTML = `
+    #modal-noc {
+        display: none;
+        position: fixed;
+        z-index: 99999;
+        left: 0; top: 0; width: 100%; height: 100%;
+        background-color: rgba(0,0,0,0.95);
+        align-items: center; justify-content: center;
+    }
+    .modal-content-noc {
+        background-color: #111;
+        padding: 30px;
+        border: 4px solid #ff0000;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 0 50px rgba(255, 0, 0, 0.6);
+        width: 90%;
+        max-width: 600px;
+        color: white;
+    }
+    .info-alerta { text-align: left; margin: 20px 0; font-size: 1.1em; border-top: 1px solid #333; padding-top: 15px; }
+    .info-alerta p { margin: 10px 0; }
+    .desc-box { 
+        background: #000; padding: 10px; border-radius: 8px; 
+        color: #ccc; max-height: 120px; overflow-y: auto; 
+        border: 1px solid #222; font-size: 0.9em; line-height: 1.4;
+    }
+    .btn-visto {
+        background-color: #ff0000; color: white; border: none;
+        padding: 20px; font-size: 22px; font-weight: bold;
+        border-radius: 10px; cursor: pointer; width: 100%; margin-top: 10px;
+    }
+    .btn-visto:hover { background-color: #b30000; transform: scale(1.02); }
+    .blink { animation: blinker 0.8s linear infinite; color: #ff0000; }
+    @keyframes blinker { 50% { opacity: 0; } }
+`;
+document.head.appendChild(style);
+
+// 3. Criar o HTML do Alerta (AGORA COM TODOS OS CAMPOS)
+const modalDiv = document.createElement('div');
+modalDiv.id = 'modal-noc';
+modalDiv.innerHTML = `
+    <div class="modal-content-noc">
+        <h1 class="blink">🚨 NOVO CHAMADO MILVUS 🚨</h1>
+        <div class="info-alerta">
+            <p><strong>CÓDIGO:</strong> <span id="noc-codigo" style="color:#ff4444">---</span></p>
+            <p><strong>CLIENTE:</strong> <span id="noc-cliente">---</span></p>
+            <p><strong>ASSUNTO:</strong> <span id="id-do-assunto">---</span></p>
+            <p><strong>MESA:</strong> <span id="id-da-mesa">---</span></p>
+            <p><strong>DESCRIÇÃO:</strong></p>
+            <div id="id-da-descricao" class="desc-box">---</div>
+        </div>
+        <button class="btn-visto" onclick="fecharModalNoc()">ESTOU CIENTE / PARAR SOM</button>
+    </div>
+`;
+document.body.appendChild(modalDiv);
+let ultimoIdVisto = null; // Cada PC terá sua própria memória local
+
+function monitorarBot() {
+    // IMPORTANTE: Se os outros acessam seu PC, o SERVER_IP deve ser o seu IP da rede (ex: 192.168.1.10)
+    // Se deixar hostname, eles vão tentar acessar o IP deles mesmos.
+    const SERVER_IP = window.location.hostname || '127.0.0.1'; 
+    
+    fetch(`http://${SERVER_IP}:5000/get_notificacao`)
+        .then(response => response.json())
+        .then(data => {
+            // Só dispara o alerta se o ID do chamado for diferente do último que este PC mostrou
+            if (data.id_chamado && data.id_chamado !== ultimoIdVisto) {
+                
+                document.getElementById('noc-codigo').innerText = data.dados.codigo;
+                document.getElementById('noc-cliente').innerText = data.dados.cliente;
+                document.getElementById('id-do-assunto').innerText = data.dados.assunto;
+                document.getElementById('id-da-mesa').innerText = data.dados.mesa;
+                document.getElementById('id-da-descricao').innerText = data.dados.descricao;
+
+                document.getElementById('modal-noc').style.display = 'flex';
+                
+                // Tenta tocar o som (precisa de um clique prévio na página)
+                somAlerta.play().catch(e => console.warn("Clique na tela para habilitar o som!"));
+
+                // Salva que este PC já viu esse chamado específico
+                ultimoIdVisto = data.id_chamado;
+            }
+        })
+        .catch(error => console.error("Erro ao buscar notificação:", error));
+}
+
+// Remova qualquer chamada de fetch para /limpar_notificacao dentro da função fecharModalNoc
+function fecharModalNoc() {
+    document.getElementById('modal-noc').style.display = 'none';
+    somAlerta.pause();
+    somAlerta.currentTime = 0; 
+}
+
+setInterval(monitorarBot, 3000);
+</script>
+
+</body>
+</html>

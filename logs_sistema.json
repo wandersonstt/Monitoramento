@@ -1,0 +1,104 @@
+[
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor MEGANET 200 MG normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor WLAN normalizou. Ping: 5ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor SWITCH-CORE (DC) normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor SWITCH-07-CAIXA normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor SWITCH-05-CONSULTORIOS normalizou. Ping: 2ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor SWITCH-03-PS normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor SWITCH-WIFI-ARUBA-09 normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor CMAB-FIREWALL normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:08",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor CMAB-AP-PS-02 normalizou. Ping: 2ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor CMAB-AP-PS-01 normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor CMAB-AP-DAG-02 normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor CMAB-AP-DAG-01 normalizou. Ping: 9ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor CMAB-AP-CXA normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor CMAB-AP-AUD normalizou. Ping: 1ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor PACs e WORKLIST normalizou. Ping: 57ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor PEPMV normalizou. Ping: 57ms."
+    },
+    {
+        "data": "26\/11\/2025 19:54:07",
+        "tipo": "recuperacao",
+        "titulo": "Serviço Normalizado",
+        "msg": "Latência do servidor SOULMV normalizou. Ping: 63ms."
+    }
+]

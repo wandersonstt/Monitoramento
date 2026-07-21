@@ -1,0 +1,29 @@
+{
+    "SOULMV": "10.224.190.12",
+    "PEPMV": "10.224.190.13",
+    "PACs e WORKLIST": "172.16.200.51",
+    "CMAB-AP-AUD": "10.225.30.33",
+    "CMAB-AP-CXA": "10.225.30.36",
+    "CMAB-AP-DAG-01": "10.225.30.34",
+    "CMAB-AP-DAG-02": "10.225.30.35",
+    "CMAB-AP-PS-01": "10.225.30.31",
+    "CMAB-AP-PS-02": "10.225.30.32",
+    "CMAB-FIREWALL": "10.225.50.1",
+    "SWITCH-WIFI-ARUBA-09": "10.225.50.29",
+    "SWITCH-03-PS": "10.225.50.23",
+    "SWITCH-05-CONSULTORIOS": "10.225.50.25",
+    "SWITCH-07-CAIXA": "10.225.50.27",
+    "SWITCH-CORE (DC)": "10.225.50.22",
+    "WLAN": {
+        "ip": "181.232.216.242",
+        "categoria": "Geral",
+        "icone": "server",
+        "agente": ""
+    },
+    "VIACORE (MEGA NET)": {
+        "ip": "189.89.249.101",
+        "categoria": "Geral",
+        "icone": "server",
+        "agente": ""
+    }
+}

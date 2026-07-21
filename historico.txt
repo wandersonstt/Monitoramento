@@ -1,0 +1,2167 @@
+error|08:46:18|❌ <strong>PEPMV</strong> CAIU!
+success|08:46:21|✅ <strong>PEPMV</strong> VOLTOU.
+error|08:46:25|❌ <strong>PEPMV</strong> CAIU!
+error|08:46:25|❌ <strong>PEPMV</strong> CAIU!
+success|08:46:32|✅ <strong>PEPMV</strong> VOLTOU.
+success|08:46:35|✅ <strong>PEPMV</strong> VOLTOU.
+error|08:46:39|❌ <strong>PEPMV</strong> CAIU!
+success|08:46:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|09:32:59|❌ <strong>SOULMV</strong> CAIU!
+error|09:33:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|09:33:02|✅ <strong>SOULMV</strong> VOLTOU.
+success|09:33:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|09:33:49|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|09:33:52|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|09:59:47|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|09:59:56|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:00:06|❌ <strong>SOULMV</strong> CAIU!
+success|10:00:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:03:49|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:03:53|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:05:47|❌ <strong>PEPMV</strong> CAIU!
+success|10:05:50|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:08:30|❌ <strong>PEPMV</strong> CAIU!
+success|10:08:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:12:08|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:12:11|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:14:07|❌ <strong>PEPMV</strong> CAIU!
+success|10:14:10|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:14:25|❌ <strong>PEPMV</strong> CAIU!
+error|10:14:31|❌ <strong>PEPMV</strong> CAIU!
+success|10:14:34|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:14:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:27:29|❌ <strong>PEPMV</strong> CAIU!
+error|10:27:29|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:27:32|❌ <strong>SOULMV</strong> CAIU!
+error|10:27:32|❌ <strong>PEPMV</strong> CAIU!
+error|10:27:32|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:27:35|❌ <strong>SOULMV</strong> CAIU!
+success|10:27:52|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:27:52|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:27:54|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:27:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|10:27:56|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:28:50|❌ <strong>CMAB-AP-PS-02</strong> CAIU!
+success|10:28:55|✅ <strong>CMAB-AP-PS-02</strong> VOLTOU.
+error|10:39:16|❌ <strong>SOULMV</strong> CAIU!
+error|10:39:16|❌ <strong>PEPMV</strong> CAIU!
+error|10:39:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:39:17|❌ <strong>SOULMV</strong> CAIU!
+error|10:39:17|❌ <strong>PEPMV</strong> CAIU!
+error|10:39:17|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:39:20|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:39:20|✅ <strong>PEPMV</strong> VOLTOU.
+ VOLTOU.
+success|10:39:20|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:39:20|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:39:20|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:39:38|❌ <strong>PEPMV</strong> CAIU!
+error|10:39:38|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:39:41|❌ <strong>SOULMV</strong> CAIU!
+success|10:39:41|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:39:41|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|10:39:45|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:39:45|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:39:47|❌ <strong>SOULMV</strong> CAIU!
+error|10:39:47|❌ <strong>PEPMV</strong> CAIU!
+error|10:39:47|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:39:48|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|10:39:50|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:39:50|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:39:50|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:46:46|❌ <strong>SOULMV</strong> CAIU!
+error|10:46:46|❌ <strong>PEPMV</strong> CAIU!
+error|10:46:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:46:47|❌ <strong>SOULMV</strong> CAIU!
+error|10:46:47|❌ <strong>PEPMV</strong> CAIU!
+error|10:46:47|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:46:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|10:46:59|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:47:03|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:47:03|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:47:03|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:47:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:52:12|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:52:14|❌ <strong>SOULMV</strong> CAIU!
+success|10:52:15|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|10:52:18|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:52:19|❌ <strong>PEPMV</strong> CAIU!
+success|10:52:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:53:08|❌ <strong>PEPMV</strong> CAIU!
+error|10:53:08|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:53:08|❌ <strong>SOULMV</strong> CAIU!
+error|10:53:08|❌ <strong>PEPMV</strong> CAIU!
+error|10:53:08|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|10:53:13|❌ <strong>SOULMV</strong> CAIU!
+success|10:53:29|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:53:29|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:53:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|10:53:29|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:53:29|✅ <strong>PEPMV</strong> VOLTOU.
+success|10:53:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:15:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:15:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:21:40|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:21:43|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:30:41|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:30:44|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:35:09|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:35:12|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:05:28|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|13:05:31|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:09:09|❌ <strong>SOULMV</strong> CAIU!
+success|13:09:12|✅ <strong>SOULMV</strong> VOLTOU.
+error|13:36:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|13:36:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:40:44|❌ <strong>PEPMV</strong> CAIU!
+success|13:40:47|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:53:59|❌ <strong>SOULMV</strong> CAIU!
+success|13:54:02|✅ <strong>SOULMV</strong> VOLTOU.
+error|13:56:39|❌ <strong>SOULMV</strong> CAIU!
+success|13:56:42|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:02:13|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:02:16|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|14:03:44|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:03:47|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|14:09:33|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:09:36|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|14:09:49|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:09:52|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|14:57:24|❌ <strong>PEPMV</strong> CAIU!
+success|14:57:27|✅ <strong>PEPMV</strong> VOLTOU.
+error|14:58:04|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:58:07|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:19:57|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:20:00|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:20:11|❌ <strong>PEPMV</strong> CAIU!
+success|15:20:14|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:26:05|❌ <strong>PEPMV</strong> CAIU!
+success|15:26:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|16:03:01|❌ <strong>SOULMV</strong> CAIU!
+success|16:03:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|16:13:19|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|16:13:22|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|16:24:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|16:24:13|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|16:43:08|❌ <strong>SWITCH-CORE (DC)</strong> CAIU!
+success|16:43:11|✅ <strong>SWITCH-CORE (DC)</strong> VOLTOU.
+error|17:05:29|❌ <strong>SOULMV</strong> CAIU!
+success|17:05:32|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:06:13|❌ <strong>SWITCH-07-CAIXA</strong> CAIU!
+success|17:06:16|✅ <strong>SWITCH-07-CAIXA</strong> VOLTOU.
+error|17:33:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:33:39|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:44:04|❌ <strong>SOULMV</strong> CAIU!
+success|17:44:07|✅ <strong>SOULMV</strong> VOLTOU.
+error|07:12:00|❌ <strong>SOULMV</strong> CAIU!
+success|07:12:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|07:23:59|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|07:24:01|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|07:25:59|❌ <strong>SOULMV</strong> CAIU!
+success|07:26:02|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:47:11|❌ <strong>SOULMV</strong> CAIU!
+success|08:47:14|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:47:24|❌ <strong>PEPMV</strong> CAIU!
+success|08:47:27|✅ <strong>PEPMV</strong> VOLTOU.
+error|09:10:44|❌ <strong>PEPMV</strong> CAIU!
+success|09:10:46|✅ <strong>PEPMV</strong> VOLTOU.
+error|09:55:57|❌ <strong>SOULMV</strong> CAIU!
+success|09:56:00|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:35:48|❌ <strong>SOULMV</strong> CAIU!
+success|10:35:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:05:47|❌ <strong>CMAB-AP-PS-01</strong> CAIU!
+success|14:05:50|✅ <strong>CMAB-AP-PS-01</strong> VOLTOU.
+error|15:18:41|❌ <strong>PEPMV</strong> CAIU!
+success|15:18:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:05:30|❌ <strong>CMAB-AP-PS-02</strong> CAIU!
+success|17:05:33|✅ <strong>CMAB-AP-PS-02</strong> VOLTOU.
+error|09:54:38|❌ <strong>SOULMV</strong> CAIU!
+error|09:54:38|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|09:54:41|✅ <strong>PEPMV</strong> VOLTOU.
+success|09:54:41|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|09:54:41|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:47:04|❌ <strong>SOULMV</strong> CAIU!
+success|10:47:07|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:49:29|❌ <strong>SOULMV</strong> CAIU!
+error|10:49:29|❌ <strong>PEPMV</strong> CAIU!
+success|10:49:32|✅ <strong>SOULMV</strong> VOLTOU.
+success|10:49:32|✅ <strong>PEPMV</strong> VOLTOU.
+error|11:04:00|❌ <strong>SOULMV</strong> CAIU!
+error|11:04:00|❌ <strong>PEPMV</strong> CAIU!
+error|11:04:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:04:04|✅ <strong>PEPMV</strong> VOLTOU.
+success|11:04:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|11:04:07|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:04:15|❌ <strong>SOULMV</strong> CAIU!
+error|11:04:15|❌ <strong>PEPMV</strong> CAIU!
+success|11:04:19|✅ <strong>PEPMV</strong> VOLTOU.
+success|11:04:22|✅ <strong>SOULMV</strong> VOLTOU.
+error|12:47:57|❌ <strong>PEPMV</strong> CAIU!
+success|12:48:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|12:51:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:51:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:17:36|❌ <strong>SOULMV</strong> CAIU!
+success|13:17:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|12:33:41|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:33:55|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|12:36:09|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:36:12|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:28:05|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|13:28:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:55:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|13:55:17|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|16:39:35|❌ <strong>SOULMV</strong> CAIU!
+error|16:39:35|❌ <strong>PEPMV</strong> CAIU!
+error|16:39:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|16:41:06|✅ <strong>SOULMV</strong> VOLTOU.
+success|16:41:06|✅ <strong>PEPMV</strong> VOLTOU.
+ VOLTOU.
+error|17:23:24|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:23:27|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:24:10|❌ <strong>PEPMV</strong> CAIU!
+error|17:24:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:24:13|✅ <strong>PEPMV</strong> VOLTOU.
+ VOLTOU.
+error|17:25:46|❌ <strong>SOULMV</strong> CAIU!
+success|17:25:49|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:26:05|❌ <strong>SOULMV</strong> CAIU!
+success|17:26:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:26:14|❌ <strong>SOULMV</strong> CAIU!
+success|17:26:17|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:34:41|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|17:34:44|❌ <strong>SOULMV</strong> CAIU!
+success|17:34:44|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|17:34:47|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:02:07|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:02:11|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:06:11|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:06:15|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:08:02|❌ <strong>SOULMV</strong> CAIU!
+success|18:08:05|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:09:00|❌ <strong>SOULMV</strong> CAIU!
+success|18:09:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:09:55|❌ <strong>PEPMV</strong> CAIU!
+success|18:09:58|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:11:25|❌ <strong>SOULMV</strong> CAIU!
+success|18:11:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:12:20|❌ <strong>SOULMV</strong> CAIU!
+success|18:12:23|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:12:36|❌ <strong>PEPMV</strong> CAIU!
+success|18:12:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:14:24|❌ <strong>PEPMV</strong> CAIU!
+success|18:14:27|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:14:52|❌ <strong>SOULMV</strong> CAIU!
+success|18:14:55|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:19:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:19:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:20:04|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:20:07|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:20:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:20:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:22:03|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:22:06|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:23:01|❌ <strong>SOULMV</strong> CAIU!
+success|18:23:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:24:30|❌ <strong>PEPMV</strong> CAIU!
+success|18:24:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:25:36|❌ <strong>PEPMV</strong> CAIU!
+success|18:25:40|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:37:46|❌ <strong>SOULMV</strong> CAIU!
+success|18:37:49|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:38:57|❌ <strong>SOULMV</strong> CAIU!
+success|18:39:00|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:40:45|❌ <strong>SOULMV</strong> CAIU!
+success|18:40:48|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:47:21|❌ <strong>SOULMV</strong> CAIU!
+success|18:47:24|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:47:51|❌ <strong>PEPMV</strong> CAIU!
+success|18:47:54|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:49:15|❌ <strong>PEPMV</strong> CAIU!
+success|18:49:18|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:52:26|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:52:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:53:31|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:53:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:54:51|❌ <strong>SOULMV</strong> CAIU!
+success|18:54:56|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:54:56|❌ <strong>PEPMV</strong> CAIU!
+error|18:54:56|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|18:55:00|❌ <strong>SOULMV</strong> CAIU!
+success|18:55:00|✅ <strong>PEPMV</strong> VOLTOU.
+success|18:55:00|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|18:55:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:55:46|❌ <strong>PEPMV</strong> CAIU!
+success|18:55:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:57:06|❌ <strong>SOULMV</strong> CAIU!
+success|18:57:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:58:49|❌ <strong>PEPMV</strong> CAIU!
+success|18:58:52|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:59:22|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:59:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:00:52|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:00:55|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:29:35|❌ <strong>PEPMV</strong> CAIU!
+success|19:29:38|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:29:50|❌ <strong>PEPMV</strong> CAIU!
+success|19:29:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:30:25|❌ <strong>SOULMV</strong> CAIU!
+success|19:30:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:31:00|❌ <strong>PEPMV</strong> CAIU!
+success|19:31:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:31:35|❌ <strong>SOULMV</strong> CAIU!
+success|19:31:38|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:31:50|❌ <strong>PEPMV</strong> CAIU!
+success|19:31:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:32:05|❌ <strong>PEPMV</strong> CAIU!
+success|19:32:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:32:26|❌ <strong>PEPMV</strong> CAIU!
+success|19:32:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:32:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:32:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:32:50|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:32:53|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:33:06|❌ <strong>SOULMV</strong> CAIU!
+success|19:33:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:33:15|❌ <strong>SOULMV</strong> CAIU!
+success|19:33:18|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:34:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:34:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:34:31|❌ <strong>PEPMV</strong> CAIU!
+success|19:34:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:34:43|❌ <strong>SOULMV</strong> CAIU!
+success|19:34:46|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:35:01|❌ <strong>SOULMV</strong> CAIU!
+success|19:35:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:38:41|❌ <strong>SOULMV</strong> CAIU!
+success|19:38:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:38:56|❌ <strong>SOULMV</strong> CAIU!
+success|19:38:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:40:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:40:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:40:25|❌ <strong>SOULMV</strong> CAIU!
+success|19:40:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:40:38|❌ <strong>PEPMV</strong> CAIU!
+success|19:40:41|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:41:18|❌ <strong>PEPMV</strong> CAIU!
+success|19:41:21|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:41:27|❌ <strong>SOULMV</strong> CAIU!
+success|19:41:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:44:50|❌ <strong>SOULMV</strong> CAIU!
+success|19:44:53|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:44:57|❌ <strong>PEPMV</strong> CAIU!
+error|19:45:00|❌ <strong>SOULMV</strong> CAIU!
+success|19:45:00|✅ <strong>PEPMV</strong> VOLTOU.
+success|19:45:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:45:07|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:45:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:45:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:45:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:45:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:45:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:46:00|❌ <strong>PEPMV</strong> CAIU!
+success|19:46:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:46:29|❌ <strong>SOULMV</strong> CAIU!
+success|19:46:32|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:46:32|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:46:35|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:47:01|❌ <strong>PEPMV</strong> CAIU!
+success|19:47:04|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:47:28|❌ <strong>PEPMV</strong> CAIU!
+success|19:47:31|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:47:51|❌ <strong>SOULMV</strong> CAIU!
+success|19:47:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:48:32|❌ <strong>PEPMV</strong> CAIU!
+success|19:48:35|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:48:41|❌ <strong>PEPMV</strong> CAIU!
+success|19:48:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:49:30|❌ <strong>PEPMV</strong> CAIU!
+error|19:49:34|❌ <strong>SOULMV</strong> CAIU!
+success|19:49:34|✅ <strong>PEPMV</strong> VOLTOU.
+success|19:49:37|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:49:55|❌ <strong>SOULMV</strong> CAIU!
+success|19:49:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:50:02|❌ <strong>SOULMV</strong> CAIU!
+success|19:50:05|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:51:05|❌ <strong>PEPMV</strong> CAIU!
+success|19:51:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:51:57|❌ <strong>SOULMV</strong> CAIU!
+success|19:52:00|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:52:21|❌ <strong>SOULMV</strong> CAIU!
+success|19:52:24|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:52:56|❌ <strong>SOULMV</strong> CAIU!
+success|19:52:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:53:31|❌ <strong>PEPMV</strong> CAIU!
+success|19:53:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:53:52|❌ <strong>PEPMV</strong> CAIU!
+success|19:53:55|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:54:29|❌ <strong>SOULMV</strong> CAIU!
+success|19:54:32|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:54:36|❌ <strong>SOULMV</strong> CAIU!
+success|19:54:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:54:45|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:54:48|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:55:06|❌ <strong>SOULMV</strong> CAIU!
+success|19:55:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:55:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:55:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:56:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:56:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:56:50|❌ <strong>SOULMV</strong> CAIU!
+success|19:56:53|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:56:57|❌ <strong>PEPMV</strong> CAIU!
+success|19:57:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:57:06|❌ <strong>SOULMV</strong> CAIU!
+success|19:57:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:58:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:58:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|19:58:08|❌ <strong>PEPMV</strong> CAIU!
+success|19:58:11|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:59:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|19:59:08|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:00:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:00:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:00:21|❌ <strong>PEPMV</strong> CAIU!
+success|20:00:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:00:42|❌ <strong>PEPMV</strong> CAIU!
+success|20:00:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:00:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:00:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:01:21|❌ <strong>SOULMV</strong> CAIU!
+error|20:01:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:01:24|✅ <strong>SOULMV</strong> VOLTOU.
+success|20:01:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:02:10|❌ <strong>PEPMV</strong> CAIU!
+success|20:02:13|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:02:34|❌ <strong>SOULMV</strong> CAIU!
+success|20:02:37|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:02:49|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:02:52|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:02:55|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:02:58|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:03:10|❌ <strong>PEPMV</strong> CAIU!
+success|20:03:13|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:03:37|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:03:40|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:03:52|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:03:55|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:04:07|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:04:10|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:04:14|❌ <strong>PEPMV</strong> CAIU!
+error|20:04:14|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:04:17|✅ <strong>PEPMV</strong> VOLTOU.
+success|20:04:17|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:04:20|❌ <strong>SOULMV</strong> CAIU!
+success|20:04:23|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:04:42|❌ <strong>PEPMV</strong> CAIU!
+error|20:04:42|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:04:45|✅ <strong>PEPMV</strong> VOLTOU.
+success|20:04:45|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:04:52|❌ <strong>PEPMV</strong> CAIU!
+error|20:04:52|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:04:55|✅ <strong>PEPMV</strong> VOLTOU.
+success|20:04:55|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:05:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:05:13|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:05:31|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:05:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:05:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:05:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:06:01|❌ <strong>SOULMV</strong> CAIU!
+success|20:06:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:06:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:06:13|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:06:25|❌ <strong>SOULMV</strong> CAIU!
+success|20:06:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:06:58|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|20:07:01|❌ <strong>SOULMV</strong> CAIU!
+success|20:07:01|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|20:07:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:07:31|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:07:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:08:03|❌ <strong>PEPMV</strong> CAIU!
+success|20:08:06|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:09:18|❌ <strong>PEPMV</strong> CAIU!
+success|20:09:21|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:09:27|❌ <strong>PEPMV</strong> CAIU!
+success|20:09:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:09:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:09:48|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:11:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:11:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:11:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:11:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:12:21|❌ <strong>SOULMV</strong> CAIU!
+success|20:12:24|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:12:33|❌ <strong>PEPMV</strong> CAIU!
+success|20:12:36|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:12:42|❌ <strong>PEPMV</strong> CAIU!
+success|20:12:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:12:55|❌ <strong>SOULMV</strong> CAIU!
+success|20:12:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:13:10|❌ <strong>PEPMV</strong> CAIU!
+success|20:13:13|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:13:22|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:13:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:13:31|❌ <strong>SOULMV</strong> CAIU!
+success|20:13:35|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:13:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:13:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:13:48|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:13:51|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:14:03|❌ <strong>PEPMV</strong> CAIU!
+success|20:14:06|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:14:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:14:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:14:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:14:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:14:36|❌ <strong>PEPMV</strong> CAIU!
+success|20:14:40|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:14:40|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:14:42|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:14:52|❌ <strong>SOULMV</strong> CAIU!
+success|20:14:55|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:15:32|❌ <strong>PEPMV</strong> CAIU!
+error|20:15:36|❌ <strong>SOULMV</strong> CAIU!
+success|20:15:36|✅ <strong>PEPMV</strong> VOLTOU.
+success|20:15:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:15:57|❌ <strong>SOULMV</strong> CAIU!
+success|20:16:00|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:16:26|❌ <strong>SOULMV</strong> CAIU!
+success|20:16:29|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:16:55|❌ <strong>SOULMV</strong> CAIU!
+success|20:16:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:17:50|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:17:53|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:19:06|❌ <strong>PEPMV</strong> CAIU!
+error|20:19:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:19:09|✅ <strong>PEPMV</strong> VOLTOU.
+success|20:19:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:19:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:19:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:19:42|❌ <strong>PEPMV</strong> CAIU!
+success|20:19:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:19:57|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:20:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:20:07|❌ <strong>SOULMV</strong> CAIU!
+success|20:20:13|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:20:25|❌ <strong>SOULMV</strong> CAIU!
+success|20:20:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:20:41|❌ <strong>SOULMV</strong> CAIU!
+error|20:20:41|❌ <strong>PEPMV</strong> CAIU!
+success|20:20:44|✅ <strong>SOULMV</strong> VOLTOU.
+success|20:20:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:20:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:20:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:21:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:21:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:21:21|❌ <strong>PEPMV</strong> CAIU!
+success|20:21:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:21:39|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:21:42|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:21:45|❌ <strong>PEPMV</strong> CAIU!
+success|20:21:48|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:22:26|❌ <strong>SOULMV</strong> CAIU!
+success|20:22:29|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:22:55|❌ <strong>PEPMV</strong> CAIU!
+success|20:22:58|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:23:30|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:23:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:23:37|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:23:40|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:24:32|❌ <strong>PEPMV</strong> CAIU!
+success|20:24:35|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:25:41|❌ <strong>SOULMV</strong> CAIU!
+success|20:25:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:26:16|❌ <strong>SOULMV</strong> CAIU!
+success|20:26:19|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:26:25|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:26:28|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:26:37|❌ <strong>PEPMV</strong> CAIU!
+success|20:26:40|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:27:21|❌ <strong>SOULMV</strong> CAIU!
+success|20:27:24|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:27:53|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:27:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:28:32|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|20:28:35|❌ <strong>SOULMV</strong> CAIU!
+success|20:28:35|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|20:28:38|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:28:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:28:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:29:46|❌ <strong>PEPMV</strong> CAIU!
+success|20:29:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:30:12|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:30:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:30:25|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:30:28|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:30:42|❌ <strong>SOULMV</strong> CAIU!
+success|20:30:45|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:31:26|❌ <strong>PEPMV</strong> CAIU!
+success|20:31:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:31:32|❌ <strong>PEPMV</strong> CAIU!
+success|20:31:36|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:31:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:31:39|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:31:51|❌ <strong>PEPMV</strong> CAIU!
+success|20:31:54|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:31:57|❌ <strong>PEPMV</strong> CAIU!
+success|20:32:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:32:06|❌ <strong>SOULMV</strong> CAIU!
+success|20:32:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:32:13|❌ <strong>SOULMV</strong> CAIU!
+success|20:32:16|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:32:16|❌ <strong>PEPMV</strong> CAIU!
+success|20:32:19|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:32:43|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:32:46|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:33:20|❌ <strong>PEPMV</strong> CAIU!
+success|20:33:23|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:33:27|❌ <strong>PEPMV</strong> CAIU!
+error|20:33:31|❌ <strong>SOULMV</strong> CAIU!
+success|20:33:34|✅ <strong>SOULMV</strong> VOLTOU.
+success|20:33:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:33:46|❌ <strong>SOULMV</strong> CAIU!
+success|20:33:49|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:33:56|❌ <strong>PEPMV</strong> CAIU!
+success|20:33:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:34:28|❌ <strong>PEPMV</strong> CAIU!
+success|20:34:31|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:34:45|❌ <strong>SOULMV</strong> CAIU!
+success|20:34:48|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:35:00|❌ <strong>SOULMV</strong> CAIU!
+success|20:35:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:35:27|❌ <strong>SOULMV</strong> CAIU!
+success|20:35:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:35:50|❌ <strong>PEPMV</strong> CAIU!
+success|20:35:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:36:11|❌ <strong>SOULMV</strong> CAIU!
+success|20:36:14|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:36:37|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:36:40|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:36:47|❌ <strong>SOULMV</strong> CAIU!
+error|20:36:47|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:36:50|✅ <strong>SOULMV</strong> VOLTOU.
+success|20:36:50|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:38:10|❌ <strong>SOULMV</strong> CAIU!
+success|20:38:13|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:38:22|❌ <strong>SOULMV</strong> CAIU!
+success|20:38:25|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:39:11|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:39:14|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:39:40|❌ <strong>SOULMV</strong> CAIU!
+success|20:39:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:39:55|❌ <strong>SOULMV</strong> CAIU!
+success|20:39:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:40:42|❌ <strong>SOULMV</strong> CAIU!
+error|20:40:42|❌ <strong>PEPMV</strong> CAIU!
+success|20:40:45|✅ <strong>SOULMV</strong> VOLTOU.
+success|20:40:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:41:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:41:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:41:21|❌ <strong>PEPMV</strong> CAIU!
+success|20:41:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:43:21|❌ <strong>PEPMV</strong> CAIU!
+success|20:43:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:43:42|❌ <strong>PEPMV</strong> CAIU!
+success|20:43:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:44:51|❌ <strong>SOULMV</strong> CAIU!
+success|20:44:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:45:25|❌ <strong>SOULMV</strong> CAIU!
+success|20:45:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:45:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:45:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:46:01|❌ <strong>SOULMV</strong> CAIU!
+success|20:46:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:46:23|❌ <strong>SOULMV</strong> CAIU!
+error|20:46:23|❌ <strong>PEPMV</strong> CAIU!
+success|20:46:26|✅ <strong>SOULMV</strong> VOLTOU.
+success|20:46:26|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:46:32|❌ <strong>SOULMV</strong> CAIU!
+success|20:46:35|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:46:41|❌ <strong>SOULMV</strong> CAIU!
+success|20:46:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:47:36|❌ <strong>PEPMV</strong> CAIU!
+success|20:47:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:47:48|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:47:51|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:48:00|❌ <strong>SOULMV</strong> CAIU!
+success|20:48:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:48:15|❌ <strong>SOULMV</strong> CAIU!
+success|20:48:18|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:48:42|❌ <strong>SOULMV</strong> CAIU!
+success|20:48:45|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:49:17|❌ <strong>SOULMV</strong> CAIU!
+success|20:49:20|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:49:26|❌ <strong>PEPMV</strong> CAIU!
+success|20:49:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:49:41|❌ <strong>SOULMV</strong> CAIU!
+success|20:49:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:50:11|❌ <strong>PEPMV</strong> CAIU!
+success|20:50:14|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:51:26|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:51:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:51:41|❌ <strong>SOULMV</strong> CAIU!
+success|20:51:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:51:50|❌ <strong>PEPMV</strong> CAIU!
+success|20:51:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:52:42|❌ <strong>PEPMV</strong> CAIU!
+success|20:52:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:53:26|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:53:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:54:41|❌ <strong>PEPMV</strong> CAIU!
+success|20:54:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:54:56|❌ <strong>PEPMV</strong> CAIU!
+success|20:54:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:55:05|❌ <strong>PEPMV</strong> CAIU!
+success|20:55:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:55:40|❌ <strong>SOULMV</strong> CAIU!
+success|20:55:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:55:55|❌ <strong>PEPMV</strong> CAIU!
+success|20:55:58|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:56:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:56:13|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:56:36|❌ <strong>SOULMV</strong> CAIU!
+success|20:56:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:56:46|❌ <strong>PEPMV</strong> CAIU!
+success|20:56:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:57:15|❌ <strong>SOULMV</strong> CAIU!
+success|20:57:18|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:58:11|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:58:14|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:58:26|❌ <strong>PEPMV</strong> CAIU!
+success|20:58:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|20:58:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|20:58:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|20:58:56|❌ <strong>SOULMV</strong> CAIU!
+success|20:58:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:59:05|❌ <strong>SOULMV</strong> CAIU!
+success|20:59:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|20:59:51|❌ <strong>SOULMV</strong> CAIU!
+success|20:59:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:00:02|❌ <strong>PEPMV</strong> CAIU!
+error|21:00:02|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:00:05|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|21:00:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:00:26|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:00:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:01:40|❌ <strong>PEPMV</strong> CAIU!
+success|21:01:43|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:03:21|❌ <strong>PEPMV</strong> CAIU!
+success|21:03:25|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:03:25|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:03:28|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:03:45|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:03:48|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:04:06|❌ <strong>SOULMV</strong> CAIU!
+success|21:04:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:05:01|❌ <strong>SOULMV</strong> CAIU!
+success|21:05:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:06:10|❌ <strong>PEPMV</strong> CAIU!
+success|21:06:13|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:06:25|❌ <strong>SOULMV</strong> CAIU!
+success|21:06:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:09:01|❌ <strong>PEPMV</strong> CAIU!
+success|21:09:04|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:09:10|❌ <strong>PEPMV</strong> CAIU!
+success|21:09:13|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:09:25|❌ <strong>PEPMV</strong> CAIU!
+success|21:09:28|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:10:20|❌ <strong>SOULMV</strong> CAIU!
+success|21:10:23|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:11:56|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:11:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:12:31|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:12:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:12:46|❌ <strong>PEPMV</strong> CAIU!
+success|21:12:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:13:27|❌ <strong>PEPMV</strong> CAIU!
+success|21:13:30|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:15:47|❌ <strong>SOULMV</strong> CAIU!
+success|21:15:50|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:17:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:17:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:17:45|❌ <strong>PEPMV</strong> CAIU!
+success|21:17:48|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:21:57|❌ <strong>PEPMV</strong> CAIU!
+success|21:22:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:23:01|❌ <strong>SOULMV</strong> CAIU!
+success|21:23:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:27:50|❌ <strong>PEPMV</strong> CAIU!
+success|21:27:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:30:25|❌ <strong>PEPMV</strong> CAIU!
+success|21:30:28|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:31:00|❌ <strong>PEPMV</strong> CAIU!
+success|21:31:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:32:15|❌ <strong>PEPMV</strong> CAIU!
+success|21:32:18|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:33:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:33:13|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:34:25|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:34:28|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:37:40|❌ <strong>SOULMV</strong> CAIU!
+success|21:37:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:38:20|❌ <strong>SOULMV</strong> CAIU!
+success|21:38:23|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:39:41|❌ <strong>SOULMV</strong> CAIU!
+success|21:39:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:39:50|❌ <strong>SOULMV</strong> CAIU!
+success|21:39:53|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:40:31|❌ <strong>PEPMV</strong> CAIU!
+success|21:40:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:43:11|❌ <strong>PEPMV</strong> CAIU!
+success|21:43:14|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:43:31|❌ <strong>SOULMV</strong> CAIU!
+success|21:43:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:43:49|❌ <strong>PEPMV</strong> CAIU!
+success|21:43:52|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:43:56|❌ <strong>SOULMV</strong> CAIU!
+success|21:43:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:44:05|❌ <strong>SOULMV</strong> CAIU!
+success|21:44:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:45:00|❌ <strong>SOULMV</strong> CAIU!
+success|21:45:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:46:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:46:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:46:13|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:46:16|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:48:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:48:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:48:50|❌ <strong>PEPMV</strong> CAIU!
+success|21:48:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:49:25|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:49:28|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:49:46|❌ <strong>PEPMV</strong> CAIU!
+success|21:49:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:49:52|❌ <strong>SOULMV</strong> CAIU!
+success|21:49:55|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:51:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:51:39|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:51:56|❌ <strong>SOULMV</strong> CAIU!
+success|21:51:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:52:32|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:52:35|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:52:41|❌ <strong>PEPMV</strong> CAIU!
+success|21:52:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:52:56|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:52:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:53:06|❌ <strong>SOULMV</strong> CAIU!
+error|21:53:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:53:09|✅ <strong>SOULMV</strong> VOLTOU.
+success|21:53:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:54:01|❌ <strong>SOULMV</strong> CAIU!
+success|21:54:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:54:30|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:54:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:54:37|❌ <strong>PEPMV</strong> CAIU!
+success|21:54:40|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:54:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:54:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:54:55|❌ <strong>SOULMV</strong> CAIU!
+success|21:54:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:55:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:55:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:55:25|❌ <strong>PEPMV</strong> CAIU!
+success|21:55:28|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:55:40|❌ <strong>SOULMV</strong> CAIU!
+success|21:55:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:56:15|❌ <strong>SOULMV</strong> CAIU!
+success|21:56:18|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:56:50|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:56:53|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:57:08|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:57:15|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:59:21|❌ <strong>PEPMV</strong> CAIU!
+success|21:59:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:59:28|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:59:31|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:00:17|❌ <strong>SOULMV</strong> CAIU!
+success|22:00:20|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:00:55|❌ <strong>PEPMV</strong> CAIU!
+error|22:00:58|❌ <strong>SOULMV</strong> CAIU!
+success|22:00:58|✅ <strong>PEPMV</strong> VOLTOU.
+success|22:01:01|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:01:08|❌ <strong>SOULMV</strong> CAIU!
+success|22:01:11|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:02:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:02:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:04:41|❌ <strong>SOULMV</strong> CAIU!
+success|22:04:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:05:19|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:05:21|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:06:57|❌ <strong>PEPMV</strong> CAIU!
+success|22:07:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:07:38|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:07:41|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:08:41|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:08:44|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:09:42|❌ <strong>PEPMV</strong> CAIU!
+success|22:09:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:12:51|❌ <strong>SOULMV</strong> CAIU!
+success|22:12:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:14:25|❌ <strong>SOULMV</strong> CAIU!
+success|22:14:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:17:26|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:17:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:18:01|❌ <strong>PEPMV</strong> CAIU!
+success|22:18:04|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:18:35|❌ <strong>SOULMV</strong> CAIU!
+success|22:18:38|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:18:42|❌ <strong>SOULMV</strong> CAIU!
+success|22:18:45|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:19:31|❌ <strong>SOULMV</strong> CAIU!
+success|22:19:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:19:37|❌ <strong>PEPMV</strong> CAIU!
+error|22:19:41|❌ <strong>SOULMV</strong> CAIU!
+success|22:19:41|✅ <strong>PEPMV</strong> VOLTOU.
+success|22:19:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:19:50|❌ <strong>SOULMV</strong> CAIU!
+success|22:19:53|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:20:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:20:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:21:55|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:21:58|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:22:16|❌ <strong>SOULMV</strong> CAIU!
+success|22:22:19|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:22:45|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:22:48|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:24:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:24:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:24:41|❌ <strong>SOULMV</strong> CAIU!
+success|22:24:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:25:16|❌ <strong>PEPMV</strong> CAIU!
+success|22:25:19|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:25:25|❌ <strong>PEPMV</strong> CAIU!
+success|22:25:28|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:26:20|❌ <strong>PEPMV</strong> CAIU!
+success|22:26:23|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:27:00|❌ <strong>SOULMV</strong> CAIU!
+success|22:27:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:27:26|❌ <strong>SOULMV</strong> CAIU!
+success|22:27:29|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:27:41|❌ <strong>PEPMV</strong> CAIU!
+success|22:27:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:27:51|❌ <strong>PEPMV</strong> CAIU!
+error|22:27:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:27:54|✅ <strong>PEPMV</strong> VOLTOU.
+success|22:27:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:28:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:28:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:29:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:29:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:30:01|❌ <strong>PEPMV</strong> CAIU!
+success|22:30:04|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:30:18|❌ <strong>SOULMV</strong> CAIU!
+success|22:30:21|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:30:56|❌ <strong>SOULMV</strong> CAIU!
+success|22:30:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:32:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:32:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:33:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:33:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:33:12|❌ <strong>PEPMV</strong> CAIU!
+success|22:33:15|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:33:56|❌ <strong>PEPMV</strong> CAIU!
+success|22:33:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:34:42|❌ <strong>PEPMV</strong> CAIU!
+success|22:34:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:35:02|❌ <strong>SOULMV</strong> CAIU!
+success|22:35:05|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:35:20|❌ <strong>SOULMV</strong> CAIU!
+success|22:35:23|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:35:38|❌ <strong>PEPMV</strong> CAIU!
+success|22:35:41|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:35:47|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:35:50|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:35:59|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:36:02|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:36:11|❌ <strong>PEPMV</strong> CAIU!
+success|22:36:14|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:37:41|❌ <strong>PEPMV</strong> CAIU!
+success|22:37:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:38:12|❌ <strong>SOULMV</strong> CAIU!
+success|22:38:16|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:38:16|❌ <strong>PEPMV</strong> CAIU!
+success|22:38:19|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:39:11|❌ <strong>SOULMV</strong> CAIU!
+success|22:39:14|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:39:42|❌ <strong>PEPMV</strong> CAIU!
+success|22:39:46|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:39:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:39:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:39:56|❌ <strong>SOULMV</strong> CAIU!
+success|22:39:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:41:03|❌ <strong>SOULMV</strong> CAIU!
+success|22:41:06|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:41:22|❌ <strong>PEPMV</strong> CAIU!
+success|22:41:25|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:42:11|❌ <strong>SOULMV</strong> CAIU!
+success|22:42:14|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:42:18|❌ <strong>SOULMV</strong> CAIU!
+success|22:42:21|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:42:48|❌ <strong>SOULMV</strong> CAIU!
+success|22:42:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:43:55|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:43:58|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:44:41|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:44:44|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:45:07|❌ <strong>SOULMV</strong> CAIU!
+success|22:45:10|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:45:32|❌ <strong>SOULMV</strong> CAIU!
+success|22:45:35|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:45:57|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:46:00|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:47:16|❌ <strong>SOULMV</strong> CAIU!
+success|22:47:19|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:49:08|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|22:49:12|❌ <strong>PEPMV</strong> CAIU!
+success|22:49:12|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|22:49:15|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:49:23|❌ <strong>SOULMV</strong> CAIU!
+success|22:49:26|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:49:42|❌ <strong>PEPMV</strong> CAIU!
+success|22:49:46|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:49:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:49:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:49:56|❌ <strong>SOULMV</strong> CAIU!
+success|22:49:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:50:57|❌ <strong>PEPMV</strong> CAIU!
+success|22:51:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:51:37|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:51:40|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:52:32|❌ <strong>PEPMV</strong> CAIU!
+success|22:52:35|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:52:42|❌ <strong>PEPMV</strong> CAIU!
+success|22:52:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:54:46|❌ <strong>SOULMV</strong> CAIU!
+success|22:54:49|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:54:56|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:54:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:55:21|❌ <strong>PEPMV</strong> CAIU!
+success|22:55:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:55:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:55:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:55:56|❌ <strong>PEPMV</strong> CAIU!
+success|22:55:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:56:21|❌ <strong>SOULMV</strong> CAIU!
+success|22:56:24|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:56:40|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:56:43|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:57:06|❌ <strong>SOULMV</strong> CAIU!
+success|22:57:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:57:46|❌ <strong>PEPMV</strong> CAIU!
+success|22:57:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:57:56|❌ <strong>PEPMV</strong> CAIU!
+success|22:57:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:58:21|❌ <strong>PEPMV</strong> CAIU!
+success|22:58:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:59:16|❌ <strong>PEPMV</strong> CAIU!
+success|22:59:19|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:00:36|❌ <strong>SOULMV</strong> CAIU!
+success|23:00:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:01:16|❌ <strong>PEPMV</strong> CAIU!
+success|23:01:19|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:01:41|❌ <strong>PEPMV</strong> CAIU!
+success|23:01:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:01:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:01:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:02:01|❌ <strong>PEPMV</strong> CAIU!
+success|23:02:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:02:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:02:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:02:46|❌ <strong>PEPMV</strong> CAIU!
+success|23:02:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:02:56|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:02:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:03:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:03:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:03:46|❌ <strong>SOULMV</strong> CAIU!
+success|23:03:49|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:04:41|❌ <strong>SOULMV</strong> CAIU!
+success|23:04:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:05:21|❌ <strong>PEPMV</strong> CAIU!
+success|23:05:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:05:31|❌ <strong>PEPMV</strong> CAIU!
+success|23:05:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:05:56|❌ <strong>PEPMV</strong> CAIU!
+success|23:05:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:07:27|❌ <strong>SOULMV</strong> CAIU!
+success|23:07:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:08:22|❌ <strong>PEPMV</strong> CAIU!
+success|23:08:25|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:09:02|❌ <strong>PEPMV</strong> CAIU!
+success|23:09:06|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:09:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:09:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:09:22|❌ <strong>PEPMV</strong> CAIU!
+success|23:09:25|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:09:56|❌ <strong>SOULMV</strong> CAIU!
+success|23:09:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:10:18|❌ <strong>PEPMV</strong> CAIU!
+success|23:10:21|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:10:37|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:10:40|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:10:56|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:10:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:12:12|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:12:15|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:14:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:14:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:15:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:15:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:16:36|❌ <strong>SOULMV</strong> CAIU!
+success|23:16:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:17:13|❌ <strong>PEPMV</strong> CAIU!
+success|23:17:16|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:17:26|❌ <strong>SOULMV</strong> CAIU!
+success|23:17:29|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:18:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:18:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:20:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:20:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:21:35|❌ <strong>SOULMV</strong> CAIU!
+success|23:21:38|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:22:06|❌ <strong>PEPMV</strong> CAIU!
+success|23:22:09|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:22:41|❌ <strong>SOULMV</strong> CAIU!
+success|23:22:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:23:30|❌ <strong>PEPMV</strong> CAIU!
+success|23:23:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:24:16|❌ <strong>SOULMV</strong> CAIU!
+success|23:24:19|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:24:56|❌ <strong>PEPMV</strong> CAIU!
+success|23:24:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:25:12|❌ <strong>SOULMV</strong> CAIU!
+success|23:25:16|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:25:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|23:25:20|❌ <strong>PEPMV</strong> CAIU!
+success|23:25:20|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|23:25:23|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:25:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:25:39|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:27:16|❌ <strong>SOULMV</strong> CAIU!
+success|23:27:19|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:28:50|❌ <strong>PEPMV</strong> CAIU!
+success|23:28:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:29:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:29:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:29:16|❌ <strong>PEPMV</strong> CAIU!
+success|23:29:19|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:30:23|❌ <strong>SOULMV</strong> CAIU!
+success|23:30:26|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:32:30|❌ <strong>SOULMV</strong> CAIU!
+success|23:32:33|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:33:40|❌ <strong>SOULMV</strong> CAIU!
+success|23:33:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:34:05|❌ <strong>SOULMV</strong> CAIU!
+success|23:34:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:34:45|❌ <strong>PEPMV</strong> CAIU!
+success|23:34:48|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:36:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:36:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:36:50|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:36:53|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:38:46|❌ <strong>PEPMV</strong> CAIU!
+error|23:38:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:38:49|✅ <strong>PEPMV</strong> VOLTOU.
+success|23:38:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:40:05|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:40:08|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:41:30|❌ <strong>SOULMV</strong> CAIU!
+success|23:41:33|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:43:01|❌ <strong>SOULMV</strong> CAIU!
+success|23:43:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:43:26|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:43:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:43:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:43:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:44:31|❌ <strong>PEPMV</strong> CAIU!
+success|23:44:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:44:56|❌ <strong>SOULMV</strong> CAIU!
+success|23:44:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:45:21|❌ <strong>SOULMV</strong> CAIU!
+success|23:45:24|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:45:46|❌ <strong>PEPMV</strong> CAIU!
+success|23:45:49|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:46:20|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:46:23|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:48:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:48:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:49:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:49:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:49:11|❌ <strong>PEPMV</strong> CAIU!
+success|23:49:14|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:49:51|❌ <strong>PEPMV</strong> CAIU!
+error|23:49:55|❌ <strong>SOULMV</strong> CAIU!
+success|23:49:55|✅ <strong>PEPMV</strong> VOLTOU.
+success|23:49:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:50:11|❌ <strong>PEPMV</strong> CAIU!
+success|23:50:14|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:51:06|❌ <strong>PEPMV</strong> CAIU!
+success|23:51:09|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:51:22|❌ <strong>PEPMV</strong> CAIU!
+error|23:51:26|❌ <strong>SOULMV</strong> CAIU!
+success|23:51:26|✅ <strong>PEPMV</strong> VOLTOU.
+success|23:51:29|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:52:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:52:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:53:31|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:53:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:54:17|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:54:20|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:54:51|❌ <strong>PEPMV</strong> CAIU!
+success|23:54:54|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:58:31|❌ <strong>SOULMV</strong> CAIU!
+success|23:58:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:00:05|❌ <strong>SOULMV</strong> CAIU!
+success|00:00:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:00:27|❌ <strong>SOULMV</strong> CAIU!
+success|00:00:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:02:50|❌ <strong>PEPMV</strong> CAIU!
+success|00:02:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|00:05:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:05:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:06:31|❌ <strong>SOULMV</strong> CAIU!
+success|00:06:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:09:17|❌ <strong>PEPMV</strong> CAIU!
+success|00:09:21|✅ <strong>PEPMV</strong> VOLTOU.
+error|00:09:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:09:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:09:31|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:09:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:11:05|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:11:08|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:11:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:11:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:11:31|❌ <strong>SOULMV</strong> CAIU!
+success|00:11:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|07:09:12|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|07:09:20|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|07:22:22|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|07:22:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|07:22:35|❌ <strong>SOULMV</strong> CAIU!
+success|07:22:38|✅ <strong>SOULMV</strong> VOLTOU.
+error|07:23:03|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|07:23:06|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|07:23:49|❌ <strong>SOULMV</strong> CAIU!
+success|07:23:52|✅ <strong>SOULMV</strong> VOLTOU.
+error|07:26:35|❌ <strong>SOULMV</strong> CAIU!
+success|07:26:38|✅ <strong>SOULMV</strong> VOLTOU.
+error|07:28:30|❌ <strong>PEPMV</strong> CAIU!
+success|07:28:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|07:29:01|❌ <strong>PEPMV</strong> CAIU!
+success|07:29:04|✅ <strong>PEPMV</strong> VOLTOU.
+error|07:36:29|❌ <strong>SOULMV</strong> CAIU!
+success|07:36:32|✅ <strong>SOULMV</strong> VOLTOU.
+error|07:51:48|❌ <strong>SOULMV</strong> CAIU!
+success|07:51:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:13:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|08:13:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:13:17|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|08:13:20|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:41:08|❌ <strong>SOULMV</strong> CAIU!
+success|08:41:11|✅ <strong>SOULMV</strong> VOLTOU.
+error|09:16:05|❌ <strong>SOULMV</strong> CAIU!
+success|09:16:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|09:24:30|❌ <strong>SOULMV</strong> CAIU!
+success|09:24:33|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:11:11|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:11:15|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:26:40|❌ <strong>SOULMV</strong> CAIU!
+success|10:26:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:34:15|❌ <strong>SOULMV</strong> CAIU!
+success|10:34:18|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:50:09|❌ <strong>PEPMV</strong> CAIU!
+success|10:50:12|✅ <strong>PEPMV</strong> VOLTOU.
+error|11:05:05|❌ <strong>SOULMV</strong> CAIU!
+success|11:05:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:06:07|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:06:10|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|12:03:44|❌ <strong>SOULMV</strong> CAIU!
+success|12:03:47|✅ <strong>SOULMV</strong> VOLTOU.
+error|12:06:22|❌ <strong>PEPMV</strong> CAIU!
+success|12:06:25|✅ <strong>PEPMV</strong> VOLTOU.
+error|12:12:59|❌ <strong>SOULMV</strong> CAIU!
+error|12:12:59|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:13:02|✅ <strong>SOULMV</strong> VOLTOU.
+success|12:13:02|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|12:59:19|❌ <strong>PEPMV</strong> CAIU!
+success|12:59:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:05:19|❌ <strong>PEPMV</strong> CAIU!
+success|13:05:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:47:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|13:47:39|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:53:55|❌ <strong>PEPMV</strong> CAIU!
+success|13:53:58|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:54:32|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|13:54:35|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|14:29:52|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:29:55|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:23:35|❌ <strong>PEPMV</strong> CAIU!
+success|15:23:38|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:50:25|❌ <strong>PEPMV</strong> CAIU!
+success|15:50:28|✅ <strong>PEPMV</strong> VOLTOU.
+error|16:27:45|❌ <strong>SOULMV</strong> CAIU!
+success|16:27:48|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:05:27|❌ <strong>SOULMV</strong> CAIU!
+success|17:05:31|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:34:28|❌ <strong>SOULMV</strong> CAIU!
+success|17:34:31|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:35:09|❌ <strong>SOULMV</strong> CAIU!
+success|17:35:13|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:35:33|❌ <strong>PEPMV</strong> CAIU!
+success|17:35:37|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:36:06|❌ <strong>PEPMV</strong> CAIU!
+success|17:36:10|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:36:19|❌ <strong>PEPMV</strong> CAIU!
+success|17:36:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:36:53|❌ <strong>SOULMV</strong> CAIU!
+success|17:36:56|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:35:40|❌ <strong>PEPMV</strong> CAIU!
+success|18:35:43|✅ <strong>PEPMV</strong> VOLTOU.
+error|07:59:40|❌ <strong>PEPMV</strong> CAIU!
+success|07:59:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|07:59:44|❌ <strong>SOULMV</strong> CAIU!
+success|07:59:47|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:03:42|❌ <strong>PEPMV</strong> CAIU!
+success|08:03:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|08:07:39|❌ <strong>SOULMV</strong> CAIU!
+success|08:07:42|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:11:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|08:11:39|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:18:07|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|08:18:11|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:25:24|❌ <strong>SOULMV</strong> CAIU!
+success|08:25:27|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:44:19|❌ <strong>SOULMV</strong> CAIU!
+success|08:44:22|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:49:49|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|08:49:52|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:52:48|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|08:52:51|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|09:16:31|❌ <strong>SOULMV</strong> CAIU!
+success|09:16:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|09:33:26|❌ <strong>SOULMV</strong> CAIU!
+success|09:33:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:08:08|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:08:11|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:24:05|❌ <strong>PEPMV</strong> CAIU!
+success|10:24:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:43:20|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:43:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:10:10|❌ <strong>SOULMV</strong> CAIU!
+success|11:10:13|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:31:38|❌ <strong>SOULMV</strong> CAIU!
+success|11:31:41|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:44:52|❌ <strong>SOULMV</strong> CAIU!
+success|11:44:56|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:55:07|❌ <strong>PEPMV</strong> CAIU!
+success|11:55:11|✅ <strong>PEPMV</strong> VOLTOU.
+error|12:08:28|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:08:32|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|12:47:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:47:20|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|12:50:03|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:50:07|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|12:56:56|❌ <strong>SOULMV</strong> CAIU!
+success|12:56:59|✅ <strong>SOULMV</strong> VOLTOU.
+error|13:10:09|❌ <strong>PEPMV</strong> CAIU!
+success|13:10:13|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:13:33|❌ <strong>PEPMV</strong> CAIU!
+success|13:13:37|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:15:26|❌ <strong>PEPMV</strong> CAIU!
+success|13:15:30|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:21:17|❌ <strong>SOULMV</strong> CAIU!
+success|13:21:20|✅ <strong>SOULMV</strong> VOLTOU.
+error|13:21:35|❌ <strong>PEPMV</strong> CAIU!
+success|13:21:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|13:25:36|❌ <strong>SOULMV</strong> CAIU!
+success|13:25:40|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:00:53|❌ <strong>SOULMV</strong> CAIU!
+success|14:00:56|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:14:04|❌ <strong>PEPMV</strong> CAIU!
+success|14:14:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|14:14:52|❌ <strong>SOULMV</strong> CAIU!
+error|14:14:52|❌ <strong>PEPMV</strong> CAIU!
+error|14:14:52|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:14:56|✅ <strong>SOULMV</strong> VOLTOU.
+success|14:14:56|✅ <strong>PEPMV</strong> VOLTOU.
+success|14:14:56|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|14:16:47|❌ <strong>PEPMV</strong> CAIU!
+success|14:16:51|✅ <strong>PEPMV</strong> VOLTOU.
+error|14:20:25|❌ <strong>PEPMV</strong> CAIU!
+success|14:20:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|14:21:54|❌ <strong>SOULMV</strong> CAIU!
+success|14:21:57|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:33:54|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:33:58|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|14:58:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:58:05|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:18:35|❌ <strong>PEPMV</strong> CAIU!
+success|15:18:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:19:33|❌ <strong>PEPMV</strong> CAIU!
+success|15:19:37|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:27:18|❌ <strong>PEPMV</strong> CAIU!
+success|15:27:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:28:07|❌ <strong>PEPMV</strong> CAIU!
+success|15:28:11|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:29:35|❌ <strong>PEPMV</strong> CAIU!
+success|15:29:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:31:11|❌ <strong>PEPMV</strong> CAIU!
+success|15:31:15|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:35:30|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:35:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:36:19|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:36:23|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:55:47|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:55:56|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|15:56:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|15:56:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|15:56:14|❌ <strong>SOULMV</strong> CAIU!
+success|15:56:18|✅ <strong>SOULMV</strong> VOLTOU.
+success|15:56:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:56:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|15:56:29|❌ <strong>PEPMV</strong> CAIU!
+success|15:56:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|15:56:32|✅ <strong>PEPMV</strong> VOLTOU.
+error|16:36:16|❌ <strong>PEPMV</strong> CAIU!
+
+error|16:36:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|16:36:22|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|16:36:22|✅ <strong>PEPMV</strong> VOLTOU.
+success|16:36:25|✅ <strong>SOULMV</strong> VOLTOU.
+error|16:40:36|❌ <strong>PEPMV</strong> CAIU!
+success|16:40:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:20:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:20:05|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:43:37|❌ <strong>PEPMV</strong> CAIU!
+success|17:43:40|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:45:27|❌ <strong>SOULMV</strong> CAIU!
+success|17:45:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:45:40|❌ <strong>PEPMV</strong> CAIU!
+success|17:45:43|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:54:52|❌ <strong>PEPMV</strong> CAIU!
+success|17:54:55|✅ <strong>PEPMV</strong> VOLTOU.
+error|18:00:17|❌ <strong>SOULMV</strong> CAIU!
+success|18:00:20|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:38:58|❌ <strong>SOULMV</strong> CAIU!
+success|18:39:01|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:51:26|❌ <strong>PEPMV</strong> CAIU!
+success|18:51:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|19:04:10|❌ <strong>SOULMV</strong> CAIU!
+success|19:04:13|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:07:58|❌ <strong>SOULMV</strong> CAIU!
+success|19:08:01|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:26:01|❌ <strong>SOULMV</strong> CAIU!
+success|21:26:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:26:24|❌ <strong>PEPMV</strong> CAIU!
+success|21:26:27|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:26:48|❌ <strong>PEPMV</strong> CAIU!
+success|21:26:51|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:26:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:26:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:27:03|❌ <strong>SOULMV</strong> CAIU!
+success|21:27:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:27:13|❌ <strong>SOULMV</strong> CAIU!
+success|21:27:17|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:27:17|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:27:20|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:27:23|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:27:26|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:27:30|❌ <strong>PEPMV</strong> CAIU!
+success|21:27:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:27:40|❌ <strong>SOULMV</strong> CAIU!
+success|21:27:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:27:46|❌ <strong>SOULMV</strong> CAIU!
+success|21:27:49|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:27:55|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:27:58|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:28:31|❌ <strong>PEPMV</strong> CAIU!
+success|21:28:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:28:34|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:28:37|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:28:58|❌ <strong>SOULMV</strong> CAIU!
+error|21:28:58|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:29:01|✅ <strong>SOULMV</strong> VOLTOU.
+success|21:29:01|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:29:25|❌ <strong>SOULMV</strong> CAIU!
+success|21:29:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:29:43|❌ <strong>SOULMV</strong> CAIU!
+success|21:29:46|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:29:52|❌ <strong>PEPMV</strong> CAIU!
+success|21:29:55|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:30:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:30:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:30:17|❌ <strong>PEPMV</strong> CAIU!
+success|21:30:19|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:30:43|❌ <strong>SOULMV</strong> CAIU!
+success|21:30:46|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:30:50|❌ <strong>SOULMV</strong> CAIU!
+error|21:30:50|❌ <strong>PEPMV</strong> CAIU!
+success|21:30:53|✅ <strong>SOULMV</strong> VOLTOU.
+success|21:30:53|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:30:57|❌ <strong>SOULMV</strong> CAIU!
+success|21:31:00|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:31:23|❌ <strong>SOULMV</strong> CAIU!
+success|21:31:26|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:31:26|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:31:29|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:31:36|❌ <strong>SOULMV</strong> CAIU!
+success|21:31:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:31:42|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:31:45|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:31:51|❌ <strong>SOULMV</strong> CAIU!
+success|21:31:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:32:58|❌ <strong>PEPMV</strong> CAIU!
+success|21:33:01|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:33:19|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:33:21|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:34:05|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:34:08|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:34:14|❌ <strong>SOULMV</strong> CAIU!
+success|21:34:17|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:34:26|❌ <strong>SOULMV</strong> CAIU!
+success|21:34:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:34:30|❌ <strong>PEPMV</strong> CAIU!
+success|21:34:32|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:35:02|❌ <strong>SOULMV</strong> CAIU!
+success|21:35:05|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:35:13|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:35:16|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:35:43|❌ <strong>SOULMV</strong> CAIU!
+success|21:35:45|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:37:21|❌ <strong>SOULMV</strong> CAIU!
+success|21:37:24|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:37:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:37:42|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:37:52|❌ <strong>SOULMV</strong> CAIU!
+success|21:37:55|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:38:05|❌ <strong>PEPMV</strong> CAIU!
+error|21:38:05|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:38:08|✅ <strong>PEPMV</strong> VOLTOU.
+success|21:38:08|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:38:43|❌ <strong>SOULMV</strong> CAIU!
+success|21:38:47|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:38:47|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:38:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:38:56|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:38:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:39:11|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:39:17|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:39:27|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:39:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:39:43|❌ <strong>PEPMV</strong> CAIU!
+success|21:39:46|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:40:08|❌ <strong>SOULMV</strong> CAIU!
+success|21:40:11|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:46:31|❌ <strong>SOULMV</strong> CAIU!
+success|21:46:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:46:34|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:46:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:48:00|❌ <strong>SOULMV</strong> CAIU!
+success|21:48:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:48:09|❌ <strong>SOULMV</strong> CAIU!
+success|21:48:12|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:48:25|❌ <strong>PEPMV</strong> CAIU!
+success|21:48:28|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:48:48|❌ <strong>SOULMV</strong> CAIU!
+success|21:48:52|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:48:52|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:48:55|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:48:58|❌ <strong>SOULMV</strong> CAIU!
+success|21:49:02|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:49:02|❌ <strong>PEPMV</strong> CAIU!
+error|21:49:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:49:09|✅ <strong>PEPMV</strong> VOLTOU.
+success|21:49:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:49:13|❌ <strong>SOULMV</strong> CAIU!
+success|21:49:15|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:49:42|❌ <strong>SOULMV</strong> CAIU!
+success|21:49:48|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:49:52|❌ <strong>SOULMV</strong> CAIU!
+success|21:49:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:50:10|❌ <strong>SOULMV</strong> CAIU!
+success|21:50:13|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:50:31|❌ <strong>PEPMV</strong> CAIU!
+success|21:50:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:50:44|❌ <strong>SOULMV</strong> CAIU!
+success|21:50:48|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:50:48|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:50:51|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:51:04|❌ <strong>SOULMV</strong> CAIU!
+success|21:51:07|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:51:32|❌ <strong>SOULMV</strong> CAIU!
+success|21:51:35|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:51:51|❌ <strong>SOULMV</strong> CAIU!
+success|21:51:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:53:22|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:53:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:53:32|❌ <strong>SOULMV</strong> CAIU!
+success|21:53:35|✅ <strong>SOULMV</strong> VOLTOU.
+error|21:54:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:54:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:54:25|❌ <strong>PEPMV</strong> CAIU!
+success|21:54:28|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:55:17|❌ <strong>PEPMV</strong> CAIU!
+success|21:55:20|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:55:27|❌ <strong>PEPMV</strong> CAIU!
+success|21:55:30|✅ <strong>PEPMV</strong> VOLTOU.
+error|21:56:49|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:56:52|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:58:11|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|21:58:14|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|21:58:36|❌ <strong>SOULMV</strong> CAIU!
+success|21:58:39|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:00:07|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:00:10|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:00:32|❌ <strong>SOULMV</strong> CAIU!
+success|22:00:35|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:00:42|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:00:45|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:01:37|❌ <strong>SOULMV</strong> CAIU!
+success|22:01:40|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:05:09|❌ <strong>PEPMV</strong> CAIU!
+success|22:05:12|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:07:07|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:07:10|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:07:41|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:07:44|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:07:48|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:07:51|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:11:22|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:11:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:14:40|❌ <strong>PEPMV</strong> CAIU!
+error|22:14:40|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:14:43|✅ <strong>PEPMV</strong> VOLTOU.
+success|22:14:43|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:19:08|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:19:11|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:23:51|❌ <strong>SOULMV</strong> CAIU!
+success|22:23:54|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:24:19|❌ <strong>PEPMV</strong> CAIU!
+success|22:24:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:25:41|❌ <strong>PEPMV</strong> CAIU!
+success|22:25:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:28:00|❌ <strong>PEPMV</strong> CAIU!
+success|22:28:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:34:04|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:34:07|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:36:52|❌ <strong>SOULMV</strong> CAIU!
+success|22:36:55|✅ <strong>SOULMV</strong> VOLTOU.
+error|22:38:19|❌ <strong>PEPMV</strong> CAIU!
+success|22:38:21|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:38:45|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:38:48|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:39:11|❌ <strong>PEPMV</strong> CAIU!
+success|22:39:14|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:39:38|❌ <strong>PEPMV</strong> CAIU!
+success|22:39:40|✅ <strong>PEPMV</strong> VOLTOU.
+error|22:39:50|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:39:52|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|22:40:50|❌ <strong>SOULMV</strong> CAIU!
+success|22:40:53|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:05:03|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:05:05|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:14:48|❌ <strong>SOULMV</strong> CAIU!
+success|23:14:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:19:20|❌ <strong>SOULMV</strong> CAIU!
+success|23:19:23|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:22:00|❌ <strong>PEPMV</strong> CAIU!
+success|23:22:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:22:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:22:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:35:04|❌ <strong>PEPMV</strong> CAIU!
+success|23:35:06|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:41:01|❌ <strong>SOULMV</strong> CAIU!
+success|23:41:04|✅ <strong>SOULMV</strong> VOLTOU.
+error|23:43:13|❌ <strong>PEPMV</strong> CAIU!
+success|23:43:15|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:52:40|❌ <strong>SOULMV</strong> CAIU!
+success|23:52:43|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:07:46|❌ <strong>SOULMV</strong> CAIU!
+success|00:07:48|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:15:04|❌ <strong>SOULMV</strong> CAIU!
+success|00:15:07|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:23:26|❌ <strong>PEPMV</strong> CAIU!
+success|00:23:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|00:45:44|❌ <strong>SOULMV</strong> CAIU!
+success|00:45:47|✅ <strong>SOULMV</strong> VOLTOU.
+error|01:01:35|❌ <strong>PEPMV</strong> CAIU!
+error|01:01:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|01:01:38|✅ <strong>PEPMV</strong> VOLTOU.
+success|01:01:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|01:05:27|❌ <strong>SOULMV</strong> CAIU!
+success|01:05:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|01:29:20|❌ <strong>PEPMV</strong> CAIU!
+success|01:29:23|✅ <strong>PEPMV</strong> VOLTOU.
+error|01:30:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|01:30:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:05:20|❌ <strong>PEPMV</strong> CAIU!
+success|02:05:23|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:06:22|❌ <strong>PEPMV</strong> CAIU!
+error|02:06:22|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:06:25|✅ <strong>PEPMV</strong> VOLTOU.
+success|02:06:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:07:29|❌ <strong>SOULMV</strong> CAIU!
+success|02:07:32|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:08:36|❌ <strong>PEPMV</strong> CAIU!
+success|02:08:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:09:37|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:09:40|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:11:20|❌ <strong>PEPMV</strong> CAIU!
+success|02:11:23|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:11:57|❌ <strong>PEPMV</strong> CAIU!
+success|02:12:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:12:04|❌ <strong>PEPMV</strong> CAIU!
+success|02:12:07|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:12:14|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:12:17|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:14:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:14:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:18:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:18:19|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:21:44|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:21:47|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:22:21|❌ <strong>PEPMV</strong> CAIU!
+success|02:22:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:22:43|❌ <strong>SOULMV</strong> CAIU!
+success|02:22:46|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:23:41|❌ <strong>PEPMV</strong> CAIU!
+success|02:23:44|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:24:00|❌ <strong>PEPMV</strong> CAIU!
+success|02:24:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:25:19|❌ <strong>PEPMV</strong> CAIU!
+success|02:25:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:26:17|❌ <strong>SOULMV</strong> CAIU!
+success|02:26:20|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:27:42|❌ <strong>SOULMV</strong> CAIU!
+success|02:27:45|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:28:49|❌ <strong>SOULMV</strong> CAIU!
+success|02:28:52|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:29:26|❌ <strong>SOULMV</strong> CAIU!
+success|02:29:29|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:31:15|❌ <strong>SOULMV</strong> CAIU!
+success|02:31:18|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:32:07|❌ <strong>PEPMV</strong> CAIU!
+success|02:32:10|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:33:53|❌ <strong>SOULMV</strong> CAIU!
+success|02:33:56|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:34:09|❌ <strong>PEPMV</strong> CAIU!
+success|02:34:12|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:40:55|❌ <strong>SOULMV</strong> CAIU!
+success|02:40:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:50:36|❌ <strong>PEPMV</strong> CAIU!
+success|02:50:39|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:52:25|❌ <strong>SOULMV</strong> CAIU!
+success|02:52:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|02:54:20|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:54:23|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:55:48|❌ <strong>SOULMV</strong> CAIU!
+success|02:55:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|03:01:49|❌ <strong>PEPMV</strong> CAIU!
+success|03:01:52|✅ <strong>PEPMV</strong> VOLTOU.
+error|03:05:38|❌ <strong>SOULMV</strong> CAIU!
+success|03:05:41|✅ <strong>SOULMV</strong> VOLTOU.
+error|03:11:03|❌ <strong>SOULMV</strong> CAIU!
+success|03:11:06|✅ <strong>SOULMV</strong> VOLTOU.
+error|03:11:10|❌ <strong>SOULMV</strong> CAIU!
+success|03:11:13|✅ <strong>SOULMV</strong> VOLTOU.
+error|03:13:02|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|03:13:05|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|07:51:52|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|07:51:55|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|07:59:01|❌ <strong>PEPMV</strong> CAIU!
+error|09:49:02|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|09:49:05|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|09:50:30|❌ <strong>PEPMV</strong> CAIU!
+success|09:50:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:03:53|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:03:56|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:13:03|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:13:06|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:16:08|❌ <strong>PEPMV</strong> CAIU!
+success|10:16:11|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:18:00|❌ <strong>SOULMV</strong> CAIU!
+success|10:18:03|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:20:48|❌ <strong>PEPMV</strong> CAIU!
+success|10:20:51|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:30:30|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:30:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:39:13|❌ <strong>SOULMV</strong> CAIU!
+success|10:39:16|✅ <strong>SOULMV</strong> VOLTOU.
+error|10:42:38|❌ <strong>PEPMV</strong> CAIU!
+success|10:42:41|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:52:42|❌ <strong>PEPMV</strong> CAIU!
+success|10:52:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:53:58|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:54:01|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:01:39|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:01:42|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:04:06|❌ <strong>SOULMV</strong> CAIU!
+error|11:04:06|❌ <strong>PEPMV</strong> CAIU!
+error|11:04:12|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:04:17|✅ <strong>PEPMV</strong> VOLTOU.
+success|11:04:17|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:04:22|❌ <strong>PEPMV</strong> CAIU!
+success|11:04:26|✅ <strong>PEPMV</strong> VOLTOU.
+success|11:04:30|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:10:18|❌ <strong>PEPMV</strong> CAIU!
+success|11:10:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|11:20:18|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:20:21|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:20:51|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:20:54|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:20:57|❌ <strong>PEPMV</strong> CAIU!
+success|11:21:00|✅ <strong>PEPMV</strong> VOLTOU.
+error|14:41:18|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:41:21|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:05:18|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:05:26|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:05:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:05:50|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:21:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:21:50|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:44:48|❌ <strong>SOULMV</strong> CAIU!
+success|15:44:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:22:10|❌ <strong>SOULMV</strong> CAIU!
+error|18:22:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|18:22:16|❌ <strong>PEPMV</strong> CAIU!
+success|18:22:21|✅ <strong>PEPMV</strong> VOLTOU.
+success|18:22:26|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|18:22:28|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:00:30|❌ <strong>SOULMV</strong> CAIU!
+success|11:00:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:19:00|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:19:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:45:57|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|11:46:11|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|11:49:20|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|11:49:44|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|11:54:02|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|11:54:11|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|11:54:28|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|11:54:41|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|11:59:07|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|11:59:17|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|12:22:06|❌ <strong>SOULMV</strong> CAIU!
+error|12:22:06|❌ <strong>PEPMV</strong> CAIU!
+error|12:22:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:22:22|✅ <strong>PEPMV</strong> VOLTOU.
+success|12:22:25|✅ <strong>SOULMV</strong> VOLTOU.
+success|12:22:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|13:19:22|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|13:19:24|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|14:41:12|❌ <strong>PEPMV</strong> CAIU!
+success|14:41:15|✅ <strong>PEPMV</strong> VOLTOU.
+error|14:41:25|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:41:28|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:13:35|❌ <strong>SOULMV</strong> CAIU!
+success|15:13:38|✅ <strong>SOULMV</strong> VOLTOU.
+error|15:16:55|❌ <strong>PEPMV</strong> CAIU!
+success|15:16:58|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:33:40|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:33:42|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|16:20:52|❌ <strong>SOULMV</strong> CAIU!
+success|16:20:55|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:17:30|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:17:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:19:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:19:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:29:53|❌ <strong>PEPMV</strong> CAIU!
+error|17:30:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:30:11|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:30:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:30:25|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:30:30|❌ <strong>PEPMV</strong> CAIU!
+success|17:30:34|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|17:30:42|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:30:42|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:30:46|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:30:57|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:31:00|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:32:21|❌ <strong>SOULMV</strong> CAIU!
+error|17:32:26|❌ <strong>PEPMV</strong> CAIU!
+OU.
+success|17:32:30|✅ <strong>PEPMV</strong> VOLTOU.
+success|17:32:34|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:33:30|❌ <strong>PEPMV</strong> CAIU!
+success|17:33:34|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:33:52|❌ <strong>SOULMV</strong> CAIU!
+error|17:33:52|❌ <strong>PEPMV</strong> CAIU!
+success|17:33:57|✅ <strong>PEPMV</strong> VOLTOU.
+success|17:34:02|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:34:02|❌ <strong>PEPMV</strong> CAIU!
+error|17:34:02|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:34:06|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|17:34:10|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:34:14|❌ <strong>PEPMV</strong> CAIU!
+success|17:34:18|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:56:30|❌ <strong>PEPMV</strong> CAIU!
+success|17:56:33|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:58:16|❌ <strong>SOULMV</strong> CAIU!
+success|17:58:19|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:11:15|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:11:18|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:47:12|❌ <strong>PEPMV</strong> CAIU!
+error|08:47:17|❌ <strong>SOULMV</strong> CAIU!
+success|08:47:17|✅ <strong>PEPMV</strong> VOLTOU.
+success|08:47:21|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:47:26|❌ <strong>PEPMV</strong> CAIU!
+success|08:47:31|✅ <strong>PEPMV</strong> VOLTOU.
+error|08:54:20|❌ <strong>PEPMV</strong> CAIU!
+success|08:54:24|✅ <strong>PEPMV</strong> VOLTOU.
+error|09:05:32|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|09:05:36|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|09:49:26|❌ <strong>PEPMV</strong> CAIU!
+success|09:49:29|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:02:20|❌ <strong>PEPMV</strong> CAIU!
+success|10:02:23|✅ <strong>PEPMV</strong> VOLTOU.
+error|10:10:23|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|10:10:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:13:40|❌ <strong>PEPMV</strong> CAIU!
+success|11:13:43|✅ <strong>PEPMV</strong> VOLTOU.
+error|11:23:02|❌ <strong>SOULMV</strong> CAIU!
+success|11:23:06|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:40:35|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|11:40:38|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.
+error|12:06:28|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|12:06:28|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|12:06:32|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|12:06:32|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|12:58:10|❌ <strong>SOULMV</strong> CAIU!
+success|12:58:14|✅ <strong>SOULMV</strong> VOLTOU.
+error|13:06:44|❌ <strong>SWITCH-WIFI-ARUBA-09</strong> CAIU!
+success|13:06:47|✅ <strong>SWITCH-WIFI-ARUBA-09</strong> VOLTOU.
+error|13:06:48|❌ <strong>SOULMV</strong> CAIU!
+success|13:06:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:38:56|❌ <strong>PEPMV</strong> CAIU!
+success|14:38:59|✅ <strong>PEPMV</strong> VOLTOU.
+error|14:42:40|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|14:42:43|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:20:27|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:20:30|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:27:54|❌ <strong>SOULMV</strong> CAIU!
+error|15:27:55|❌ <strong>SOULMV</strong> CAIU!
+success|15:27:58|✅ <strong>SOULMV</strong> VOLTOU.
+success|15:27:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|15:28:03|❌ <strong>SOULMV</strong> CAIU!
+error|15:28:03|❌ <strong>SOULMV</strong> CAIU!
+success|15:28:06|✅ <strong>SOULMV</strong> VOLTOU.
+success|15:28:08|✅ <strong>SOULMV</strong> VOLTOU.
+error|15:28:16|❌ <strong>PEPMV</strong> CAIU!
+success|15:28:21|✅ <strong>PEPMV</strong> VOLTOU.
+error|16:05:48|❌ <strong>CMAB-AP-DAG-01</strong> CAIU!
+success|16:05:51|✅ <strong>CMAB-AP-DAG-01</strong> VOLTOU.
+error|16:27:37|❌ <strong>SOULMV</strong> CAIU!
+error|16:27:37|❌ <strong>PEPMV</strong> CAIU!
+success|16:27:41|✅ <strong>PEPMV</strong> VOLTOU.
+success|16:27:41|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:10:38|❌ <strong>SOULMV</strong> CAIU!
+success|17:10:41|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:10:29|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|18:10:32|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:41:48|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|08:41:53|❌ <strong>PEPMV</strong> CAIU!
+success|08:41:53|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|08:41:58|✅ <strong>PEPMV</strong> VOLTOU.
+AIU!
+error|08:42:03|❌ <strong>SOULMV</strong> CAIU!
+success|08:42:09|✅ <strong>SOULMV</strong> VOLTOU.
+success|08:42:09|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:46:13|❌ <strong>SOULMV</strong> CAIU!
+error|08:46:13|❌ <strong>PEPMV</strong> CAIU!
+error|08:46:13|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|08:46:17|✅ <strong>PEPMV</strong> VOLTOU.
+
+success|08:46:17|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|08:46:21|❌ <strong>SOULMV</strong> CAIU!
+success|08:46:32|✅ <strong>SOULMV</strong> VOLTOU.
+error|11:15:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:15:25|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|11:16:12|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|11:16:15|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:25:30|❌ <strong>SOULMV</strong> CAIU!
+success|15:25:33|✅ <strong>SOULMV</strong> VOLTOU.
+error|19:28:48|❌ <strong>CMAB-AP-CXA</strong> CAIU!
+success|19:28:51|✅ <strong>CMAB-AP-CXA</strong> VOLTOU.
+error|23:16:32|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:16:35|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:55:39|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:55:42|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:19:43|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:19:46|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|01:29:59|❌ <strong>PEPMV</strong> CAIU!
+success|01:30:02|✅ <strong>PEPMV</strong> VOLTOU.
+error|05:00:04|❌ <strong>SWITCH-WIFI-ARUBA-09</strong> CAIU!
+success|05:00:07|✅ <strong>SWITCH-WIFI-ARUBA-09</strong> VOLTOU.
+error|05:39:02|❌ <strong>CMAB-AP-DAG-01</strong> CAIU!
+success|05:39:05|✅ <strong>CMAB-AP-DAG-01</strong> VOLTOU.
+error|07:22:55|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|07:22:59|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|10:48:47|❌ <strong>CMAB-AP-DAG-01</strong> CAIU!
+success|10:48:50|✅ <strong>CMAB-AP-DAG-01</strong> VOLTOU.
+error|10:52:30|❌ <strong>CMAB-AP-AUD</strong> CAIU!
+success|10:52:32|✅ <strong>CMAB-AP-AUD</strong> VOLTOU.
+error|11:02:31|❌ <strong>CMAB-AP-DAG-01</strong> CAIU!
+success|11:02:34|✅ <strong>CMAB-AP-DAG-01</strong> VOLTOU.
+error|11:41:32|❌ <strong>CMAB-AP-AUD</strong> CAIU!
+success|11:41:34|✅ <strong>CMAB-AP-AUD</strong> VOLTOU.
+error|13:54:28|❌ <strong>CMAB-AP-DAG-02</strong> CAIU!
+success|13:54:31|✅ <strong>CMAB-AP-DAG-02</strong> VOLTOU.
+error|15:10:26|❌ <strong>CMAB-AP-DAG-01</strong> CAIU!
+success|15:10:28|✅ <strong>CMAB-AP-DAG-01</strong> VOLTOU.
+error|15:18:01|❌ <strong>SWITCH-03-PS</strong> CAIU!
+error|15:18:01|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:18:03|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|15:18:04|✅ <strong>SWITCH-03-PS</strong> VOLTOU.
+error|15:18:11|❌ <strong>CMAB-AP-PS-01</strong> CAIU!
+success|15:18:14|✅ <strong>CMAB-AP-PS-01</strong> VOLTOU.
+error|16:01:10|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|16:01:16|❌ <strong>SOULMV</strong> CAIU!
+error|16:01:16|❌ <strong>PEPMV</strong> CAIU!
+error|16:01:16|❌ <strong>SOULMV</strong> CAIU!
+error|16:01:16|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|16:01:16|❌ <strong>PEPMV</strong> CAIU!
+success|16:02:44|✅ <strong>SOULMV</strong> VOLTOU.
+success|16:02:44|✅ <strong>PEPMV</strong> VOLTOU.
+success|16:02:44|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|16:02:45|✅ <strong>SOULMV</strong> VOLTOU.
+success|16:02:45|✅ <strong>PEPMV</strong> VOLTOU.
+success|16:02:45|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|16:05:22|❌ <strong>SOULMV</strong> CAIU!
+error|16:05:22|❌ <strong>SOULMV</strong> CAIU!
+success|16:05:25|✅ <strong>SOULMV</strong> VOLTOU.
+success|16:05:25|✅ <strong>SOULMV</strong> VOLTOU.
+error|16:11:36|❌ <strong>SOULMV</strong> CAIU!
+error|16:11:36|❌ <strong>PACs e WORKLIST</strong> CAIU!
+error|16:11:36|❌ <strong>PEPMV</strong> CAIU!
+error|16:11:37|❌ <strong>SOULMV</strong> CAIU!
+error|16:11:37|❌ <strong>PEPMV</strong> CAIU!
+error|16:11:37|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|16:13:04|✅ <strong>PEPMV</strong> VOLTOU.
+success|16:13:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|16:13:04|✅ <strong>PEPMV</strong> VOLTOU.
+success|16:13:04|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|16:13:07|✅ <strong>SOULMV</strong> VOLTOU.
+success|16:13:07|✅ <strong>SOULMV</strong> VOLTOU.
+error|16:16:57|❌ <strong>SOULMV</strong> CAIU!
+success|16:17:00|✅ <strong>SOULMV</strong> VOLTOU.
+error|16:17:06|❌ <strong>SOULMV</strong> CAIU!
+success|16:17:09|✅ <strong>SOULMV</strong> VOLTOU.
+error|16:50:54|❌ <strong>CMAB-AP-DAG-02</strong> CAIU!
+success|16:50:57|✅ <strong>CMAB-AP-DAG-02</strong> VOLTOU.
+error|16:53:01|❌ <strong>PEPMV</strong> CAIU!
+success|16:53:04|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:02:46|❌ <strong>PEPMV</strong> CAIU!
+success|17:02:48|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:11:42|❌ <strong>PEPMV</strong> CAIU!
+success|17:11:45|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:11:48|❌ <strong>SOULMV</strong> CAIU!
+success|17:11:51|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:16:46|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:16:49|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:16:59|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:17:02|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:20:04|❌ <strong>CMAB-AP-DAG-02</strong> CAIU!
+success|17:20:07|✅ <strong>CMAB-AP-DAG-02</strong> VOLTOU.
+error|17:27:30|❌ <strong>SWITCH-03-PS</strong> CAIU!
+success|17:27:32|✅ <strong>SWITCH-03-PS</strong> VOLTOU.
+error|22:39:29|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|22:39:32|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:05:53|❌ <strong>PEPMV</strong> CAIU!
+success|23:05:56|✅ <strong>PEPMV</strong> VOLTOU.
+error|23:19:35|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:19:38|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:22:28|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|23:22:31|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|23:57:02|❌ <strong>PEPMV</strong> CAIU!
+success|23:57:04|✅ <strong>PEPMV</strong> VOLTOU.
+error|00:06:34|❌ <strong>SOULMV</strong> CAIU!
+success|00:06:36|✅ <strong>SOULMV</strong> VOLTOU.
+error|00:14:32|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:14:35|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:24:12|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|00:24:15|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|00:38:05|❌ <strong>PEPMV</strong> CAIU!
+success|00:38:08|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:04:04|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|02:04:06|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|02:05:33|❌ <strong>PEPMV</strong> CAIU!
+success|02:05:35|✅ <strong>PEPMV</strong> VOLTOU.
+error|02:11:22|❌ <strong>SOULMV</strong> CAIU!
+success|02:11:25|✅ <strong>SOULMV</strong> VOLTOU.
+error|06:30:33|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|06:30:35|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|09:21:30|❌ <strong>SOULMV</strong> CAIU!
+success|09:21:33|✅ <strong>SOULMV</strong> VOLTOU.
+error|18:31:03|❌ <strong>SOULMV</strong> CAIU!
+success|18:31:06|✅ <strong>SOULMV</strong> VOLTOU.
+error|08:47:59|❌ <strong>PEPMV</strong> CAIU!
+success|08:48:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|08:48:07|❌ <strong>PEPMV</strong> CAIU!
+success|08:48:10|✅ <strong>PEPMV</strong> VOLTOU.
+error|08:48:33|❌ <strong>PEPMV</strong> CAIU!
+success|08:48:40|✅ <strong>PEPMV</strong> VOLTOU.
+error|08:48:48|❌ <strong>PEPMV</strong> CAIU!
+success|08:48:51|✅ <strong>PEPMV</strong> VOLTOU.
+error|11:00:07|❌ <strong>PEPMV</strong> CAIU!
+success|11:00:10|✅ <strong>PEPMV</strong> VOLTOU.
+error|12:06:00|❌ <strong>PEPMV</strong> CAIU!
+success|12:06:03|✅ <strong>PEPMV</strong> VOLTOU.
+error|12:58:29|❌ <strong>SOULMV</strong> CAIU!
+success|12:58:33|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:14:41|❌ <strong>SOULMV</strong> CAIU!
+success|14:14:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|14:44:44|❌ <strong>PEPMV</strong> CAIU!
+success|14:44:47|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:05:45|❌ <strong>PEPMV</strong> CAIU!
+success|15:05:48|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:23:41|❌ <strong>SOULMV</strong> CAIU!
+success|15:23:44|✅ <strong>SOULMV</strong> VOLTOU.
+error|15:24:17|❌ <strong>PEPMV</strong> CAIU!
+error|15:24:22|❌ <strong>SOULMV</strong> CAIU!
+success|15:24:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:24:22|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:24:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:24:38|❌ <strong>PEPMV</strong> CAIU!
+error|15:24:38|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:24:43|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:24:49|❌ <strong>PEPMV</strong> CAIU!
+success|15:26:22|✅ <strong>SOULMV</strong> VOLTOU.
+success|15:26:22|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:26:27|❌ <strong>SOULMV</strong> CAIU!
+error|15:26:27|❌ <strong>PEPMV</strong> CAIU!
+success|15:26:33|✅ <strong>PEPMV</strong> VOLTOU.
+success|15:26:33|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:26:37|❌ <strong>PEPMV</strong> CAIU!
+success|15:26:37|✅ <strong>SOULMV</strong> VOLTOU.
+error|15:26:42|❌ <strong>SOULMV</strong> CAIU!
+success|15:26:42|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:26:42|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:26:47|✅ <strong>SOULMV</strong> VOLTOU.
+error|15:26:47|❌ <strong>PEPMV</strong> CAIU!
+success|15:26:47|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+success|15:27:06|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:27:06|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|15:27:10|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|15:27:14|❌ <strong>PEPMV</strong> CAIU!
+success|15:27:17|✅ <strong>PEPMV</strong> VOLTOU.
+error|15:34:35|❌ <strong>PEPMV</strong> CAIU!
+error|15:34:40|❌ <strong>SOULMV</strong> CAIU!
+success|15:34:40|✅ <strong>PEPMV</strong> VOLTOU.
+success|15:34:57|✅ <strong>SOULMV</strong> VOLTOU.
+error|16:36:48|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|16:36:51|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|16:41:29|❌ <strong>PEPMV</strong> CAIU!
+success|16:41:32|✅ <strong>PEPMV</strong> VOLTOU.
+error|16:42:28|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|16:42:31|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|17:16:48|❌ <strong>PEPMV</strong> CAIU!
+success|17:16:51|✅ <strong>PEPMV</strong> VOLTOU.
+error|17:23:55|❌ <strong>SOULMV</strong> CAIU!
+success|17:23:58|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:34:26|❌ <strong>SOULMV</strong> CAIU!
+success|17:34:29|✅ <strong>SOULMV</strong> VOLTOU.
+error|17:36:21|❌ <strong>PACs e WORKLIST</strong> CAIU!
+success|17:36:24|✅ <strong>PACs e WORKLIST</strong> VOLTOU.
+error|18:34:28|❌ <strong>VIACORE (MEGA NET)</strong> CAIU!
+success|18:34:31|✅ <strong>VIACORE (MEGA NET)</strong> VOLTOU.

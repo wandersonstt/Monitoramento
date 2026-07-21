@@ -1,0 +1,121 @@
+{
+    "SOULMV": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "PEPMV": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "PACs e WORKLIST": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "CMAB-AP-AUD": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "CMAB-AP-CXA": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "CMAB-AP-DAG-01": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "CMAB-AP-DAG-02": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "CMAB-AP-PS-01": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "CMAB-AP-PS-02": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "CMAB-FIREWALL": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "SWITCH-WIFI-ARUBA-09": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "SWITCH-03-PS": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "SWITCH-05-CONSULTORIOS": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "SWITCH-07-CAIXA": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "SWITCH-CORE (DC)": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "WLAN": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    },
+    "MEGANET 200 MG": {
+        "falhas": 0,
+        "status_atual": "online",
+        "notificado": false,
+        "status_registrado": "online",
+        "contador_falhas": 0
+    }
+}

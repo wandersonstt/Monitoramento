@@ -1,0 +1,11 @@
+{
+  "name": "NOC Monitor",
+  "short_name": "NOC",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#2c3e50",
+  "theme_color": "#2c3e50",
+  "icons": [
+    { "src": "plano_de_fundo/logo.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}
